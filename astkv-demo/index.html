@@ -84,7 +84,7 @@
   <p class="sub">실제 측정 기록을 재생하는 화면입니다. 서버·GPU에 연결하지 않습니다.</p>
   <ol class="flow">
     <li>django 저장소에 대한 코드 질문 24개를 <b>3.5초마다 하나씩</b> 보냅니다. 질문마다 검색한 코드 약 4.4만 토큰이 함께 들어갑니다.</li>
-    <li><span class="a">왼쪽</span>은 baseline(prefix caching만 켬), <span class="b">오른쪽</span>은 이전 질문에서 계산한 코드 조각의 KV를 다시 쓰는 서버입니다. 질문과 보내는 시각은 같습니다.</li>
+    <li><span class="a">왼쪽</span>은 baseline(prefix caching만 켬), <span class="b">오른쪽</span>은 이전 질문에서 계산한 KV를 다시 쓰는 ReCoSpan입니다. 질문과 보내는 시각은 같습니다.</li>
     <li>각 서버에서 토큰이 나온 시각을 기록해 두었고, 이 화면은 그 시각대로 글자를 띄웁니다.</li>
   </ol>
 
@@ -102,7 +102,7 @@
       <h2>baseline</h2><p class="desc">재사용 없음</p>
       <span class="big" id="A_e2e">—</span><span class="lbl">답변 완성까지 평균 (초)</span>
       <div class="stats">
-        <div><span class="sm" id="A_ttft">—</span><span class="lbl">첫 글자 평균 (초)</span></div>
+        <div><span class="sm" id="A_ttft">—</span><span class="lbl">TTFT 평균 (초)</span></div>
         <div><span class="sm" id="A_done">0 / 24</span><span class="lbl">끝낸 질문</span></div>
         <div><span class="sm" id="A_el">0:00</span><span class="lbl">경과</span></div>
       </div>
@@ -110,10 +110,10 @@
       <div class="cards"></div>
     </section>
     <section class="side B" id="sideB">
-      <h2>ReCoSpan</h2><p class="desc">코드 조각 KV 다시 씀</p>
+      <h2>ReCoSpan</h2><p class="desc">반복 구간 KV 재사용</p>
       <span class="big" id="B_e2e">—</span><span class="lbl">답변 완성까지 평균 (초)</span>
       <div class="stats">
-        <div><span class="sm" id="B_ttft">—</span><span class="lbl">첫 글자 평균 (초)</span></div>
+        <div><span class="sm" id="B_ttft">—</span><span class="lbl">TTFT 평균 (초)</span></div>
         <div><span class="sm" id="B_done">0 / 24</span><span class="lbl">끝낸 질문</span></div>
         <div><span class="sm" id="B_el">0:00</span><span class="lbl">경과</span></div>
       </div>
@@ -129,7 +129,7 @@
       <div class="saved" id="saved">—</div><span class="lbl" id="savedLbl">답변 완성 평균 단축</span>
       <div class="kv">
         <span>답변 완성 (baseline / ReCoSpan)</span><b id="k_e2e">—</b>
-        <span>첫 글자 (baseline / ReCoSpan)</span><b id="k_ttft">—</b>
+        <span>TTFT (baseline / ReCoSpan)</span><b id="k_ttft">—</b>
         <span>출력 속도 (토큰/초)</span><b id="k_tps">—</b>
         <span>전체 시간 (baseline / ReCoSpan)</span><b id="k_el">—</b>
       </div></div>
