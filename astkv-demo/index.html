@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>KV 재사용 시연</title>
+<title>ReCoSpan 시연</title>
 <style>
   :root { color-scheme:light; --bg:#f6f7f9; --panel:#fff; --line:#d9dde5; --fg:#1b1f27; --dim:#5f6775;
           --a:#e5602c; --b:#1e88c9; --ok:#1f9d55; --warn:#c98a00; --btn:#1e6fd9; }
@@ -80,11 +80,11 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>KV 재사용 시연</h1>
+  <h1>ReCoSpan 시연</h1>
   <p class="sub">실제 측정 기록을 재생하는 화면입니다. 서버·GPU에 연결하지 않습니다.</p>
   <ol class="flow">
     <li>django 저장소에 대한 코드 질문 24개를 <b>3.5초마다 하나씩</b> 보냅니다. 질문마다 검색한 코드 약 4.4만 토큰이 함께 들어갑니다.</li>
-    <li><span class="a">왼쪽</span>은 일반 vLLM(접두사 캐시만 켬), <span class="b">오른쪽</span>은 이전 질문에서 계산한 코드 조각의 KV를 다시 쓰는 서버입니다. 질문과 보내는 시각은 같습니다.</li>
+    <li><span class="a">왼쪽</span>은 baseline(prefix caching만 켬), <span class="b">오른쪽</span>은 이전 질문에서 계산한 코드 조각의 KV를 다시 쓰는 서버입니다. 질문과 보내는 시각은 같습니다.</li>
     <li>각 서버에서 토큰이 나온 시각을 기록해 두었고, 이 화면은 그 시각대로 글자를 띄웁니다.</li>
   </ol>
 
@@ -99,7 +99,7 @@
 
   <main>
     <section class="side A" id="sideA">
-      <h2>일반 vLLM</h2><p class="desc">재사용 없음</p>
+      <h2>baseline</h2><p class="desc">재사용 없음</p>
       <span class="big" id="A_e2e">—</span><span class="lbl">답변 완성까지 평균 (초)</span>
       <div class="stats">
         <div><span class="sm" id="A_ttft">—</span><span class="lbl">첫 글자 평균 (초)</span></div>
@@ -110,7 +110,7 @@
       <div class="cards"></div>
     </section>
     <section class="side B" id="sideB">
-      <h2>KV 재사용</h2><p class="desc">코드 조각 KV 다시 씀</p>
+      <h2>ReCoSpan</h2><p class="desc">코드 조각 KV 다시 씀</p>
       <span class="big" id="B_e2e">—</span><span class="lbl">답변 완성까지 평균 (초)</span>
       <div class="stats">
         <div><span class="sm" id="B_ttft">—</span><span class="lbl">첫 글자 평균 (초)</span></div>
@@ -123,15 +123,15 @@
   </main>
 
   <div class="bottom">
-    <div class="box"><h3>질문별 답변 완성까지 시간 (초) <span class="a">■ 일반</span> <span class="b">■ 재사용</span></h3>
+    <div class="box"><h3>질문별 답변 완성까지 시간 (초) <span class="a">■ baseline</span> <span class="b">■ ReCoSpan</span></h3>
       <div class="chart" id="chart"></div></div>
     <div class="box"><h3>정리</h3>
       <div class="saved" id="saved">—</div><span class="lbl" id="savedLbl">답변 완성 평균 단축</span>
       <div class="kv">
-        <span>답변 완성 (일반 / 재사용)</span><b id="k_e2e">—</b>
-        <span>첫 글자 (일반 / 재사용)</span><b id="k_ttft">—</b>
+        <span>답변 완성 (baseline / ReCoSpan)</span><b id="k_e2e">—</b>
+        <span>첫 글자 (baseline / ReCoSpan)</span><b id="k_ttft">—</b>
         <span>출력 속도 (토큰/초)</span><b id="k_tps">—</b>
-        <span>전체 시간 (일반 / 재사용)</span><b id="k_el">—</b>
+        <span>전체 시간 (baseline / ReCoSpan)</span><b id="k_el">—</b>
       </div></div>
   </div>
 
