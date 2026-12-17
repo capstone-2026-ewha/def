@@ -1,0 +1,31 @@
+{
+ "model": "qwen_ys_scikitlearn18_lsort_c1",
+ "model_path": "models/Qwen3-Coder-30B-A3B-FP8",
+ "workload": "rag_bugloc_ys_scikitlearn18_lsortfin_open.jsonl",
+ "conc": 1,
+ "total_prompt_tokens": 1886523,
+ "reps": [
+  {
+   "off": 4.6387781037224665,
+   "x0": 3.494593620300293,
+   "inj_tok": 1288896,
+   "reuse_pct": 68.32124495699232
+  },
+  {
+   "off": 4.639834509955512,
+   "x0": 3.4950348933537803,
+   "inj_tok": 1288896,
+   "reuse_pct": 68.32124495699232
+  },
+  {
+   "off": 4.640604217847188,
+   "x0": 3.5020815796322293,
+   "inj_tok": 1288896,
+   "reuse_pct": 68.32124495699232
+  }
+ ],
+ "off": 4.6397389438417225,
+ "x0": 3.497236697762101,
+ "delta_pct": -24.6242786481781,
+ "reuse_pct": 68.32124495699232
+}

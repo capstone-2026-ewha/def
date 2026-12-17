@@ -1,0 +1,31 @@
+{
+ "model": "qwen_ys_matplotlib23_lissort_c4",
+ "model_path": "models/Qwen3-Coder-30B-A3B-FP8",
+ "workload": "rag_li_ys_matplotlib23_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 471907,
+ "reps": [
+  {
+   "off": 1.897638702392578,
+   "x0": 2.2168293237686156,
+   "inj_tok": 128896,
+   "reuse_pct": 27.313856331861995
+  },
+  {
+   "off": 1.9063847184181213,
+   "x0": 2.211490845680237,
+   "inj_tok": 126768,
+   "reuse_pct": 26.86292002449635
+  },
+  {
+   "off": 1.9068555116653443,
+   "x0": 2.2135911107063295,
+   "inj_tok": 127040,
+   "reuse_pct": 26.920558499873913
+  }
+ ],
+ "off": 1.903626310825348,
+ "x0": 2.213970426718394,
+ "delta_pct": 16.30278559022918,
+ "reuse_pct": 27.03244495207742
+}

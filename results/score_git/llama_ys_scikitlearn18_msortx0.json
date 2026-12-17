@@ -1,0 +1,64 @@
+{
+ "workload": "rag_bugloc_ys_scikitlearn18_msortfin_open.jsonl",
+ "off": "llama_ys_scikitlearn18_msortoff",
+ "x0": "llama_ys_scikitlearn18_msortx0",
+ "n_기출": 23,
+ "주_FINAL": {
+  "n": 23,
+  "off": 18,
+  "x0": 17,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "주_포함": {
+  "n": 23,
+  "off": 18,
+  "x0": 17,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "버그그대로_FINAL": {
+  "n": 23,
+  "off": 18,
+  "x0": 17,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "버그그대로_포함": {
+  "n": 23,
+  "off": 18,
+  "x0": 17,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 23,
+  "off": 18,
+  "x0": 17,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "문맥필요_FINAL": {
+  "n": 11,
+  "off": 8,
+  "x0": 6,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "잘림": {
+  "off": 0,
+  "x0": 0
+ }
+}

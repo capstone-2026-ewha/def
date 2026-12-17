@@ -1,0 +1,64 @@
+{
+ "workload": "rag_bugloc_ys_pytest22_bmlsortfin_open.jsonl",
+ "off": "llama_ys_pytest22_bmlsortoff",
+ "x0": "llama_ys_pytest22_bmlsortx0",
+ "n_기출": 13,
+ "주_FINAL": {
+  "n": 13,
+  "off": 5,
+  "x0": 8,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "주_포함": {
+  "n": 13,
+  "off": 5,
+  "x0": 8,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "버그그대로_FINAL": {
+  "n": 13,
+  "off": 5,
+  "x0": 8,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "버그그대로_포함": {
+  "n": 13,
+  "off": 5,
+  "x0": 8,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 12,
+  "off": 5,
+  "x0": 7,
+  "d": 2,
+  "lost": 0,
+  "gain": 2,
+  "p": 0.5
+ },
+ "문맥필요_FINAL": {
+  "n": 12,
+  "off": 4,
+  "x0": 7,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "잘림": {
+  "off": 1,
+  "x0": 0
+ }
+}

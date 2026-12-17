@@ -1,0 +1,31 @@
+{
+ "model": "qwen_ys_pytest19_msort_c1",
+ "model_path": "models/Qwen3-Coder-30B-A3B-FP8",
+ "workload": "rag_bugloc_ys_pytest19_msortfin_open.jsonl",
+ "conc": 1,
+ "total_prompt_tokens": 378840,
+ "reps": [
+  {
+   "off": 1.4896326746259416,
+   "x0": 1.1455376148223877,
+   "inj_tok": 209648,
+   "reuse_pct": 55.339457290676805
+  },
+  {
+   "off": 1.4897284848349435,
+   "x0": 1.143195526940482,
+   "inj_tok": 209648,
+   "reuse_pct": 55.339457290676805
+  },
+  {
+   "off": 1.490560565676008,
+   "x0": 1.1468687398093087,
+   "inj_tok": 209648,
+   "reuse_pct": 55.339457290676805
+  }
+ ],
+ "off": 1.4899739083789643,
+ "x0": 1.1452006271907262,
+ "delta_pct": -23.139551588748184,
+ "reuse_pct": 55.339457290676805
+}

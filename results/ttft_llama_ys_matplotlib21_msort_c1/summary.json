@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_matplotlib21_msort_c1",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_matplotlib21_msortfin_open.jsonl",
+ "conc": 1,
+ "total_prompt_tokens": 447398,
+ "reps": [
+  {
+   "off": 1.9863791763782501,
+   "x0": 1.803081750869751,
+   "inj_tok": 124528,
+   "reuse_pct": 27.833830280868487
+  },
+  {
+   "off": 1.9852021932601929,
+   "x0": 1.8045863211154938,
+   "inj_tok": 124528,
+   "reuse_pct": 27.833830280868487
+  },
+  {
+   "off": 1.9842382967472076,
+   "x0": 1.8038728535175323,
+   "inj_tok": 124528,
+   "reuse_pct": 27.833830280868487
+  }
+ ],
+ "off": 1.9852732221285503,
+ "x0": 1.8038469751675923,
+ "delta_pct": -9.138603439502308,
+ "reuse_pct": 27.833830280868487
+}

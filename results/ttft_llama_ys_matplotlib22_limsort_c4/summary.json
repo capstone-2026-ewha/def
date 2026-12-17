@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_matplotlib22_limsort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_li_ys_matplotlib22_limsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 771237,
+ "reps": [
+  {
+   "off": 5.829174518585205,
+   "x0": 5.050829225116306,
+   "inj_tok": 290656,
+   "reuse_pct": 37.6869885651233
+  },
+  {
+   "off": 5.82502015431722,
+   "x0": 4.99107207192315,
+   "inj_tok": 291264,
+   "reuse_pct": 37.76582295714547
+  },
+  {
+   "off": 5.824813445409139,
+   "x0": 5.030369242032369,
+   "inj_tok": 291264,
+   "reuse_pct": 37.76582295714547
+  }
+ ],
+ "off": 5.826336039437188,
+ "x0": 5.024090179690608,
+ "delta_pct": -13.769302942987736,
+ "reuse_pct": 37.73954482647141
+}

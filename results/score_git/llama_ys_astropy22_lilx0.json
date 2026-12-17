@@ -1,0 +1,64 @@
+{
+ "workload": "rag_li_ys_astropy22_lilfin_open.jsonl",
+ "off": "llama_ys_astropy22_liloff",
+ "x0": "llama_ys_astropy22_lilx0",
+ "n_기출": 8,
+ "주_FINAL": {
+  "n": 8,
+  "off": 7,
+  "x0": 6,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "주_포함": {
+  "n": 8,
+  "off": 8,
+  "x0": 6,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "버그그대로_FINAL": {
+  "n": 8,
+  "off": 7,
+  "x0": 6,
+  "d": -1,
+  "lost": 2,
+  "gain": 1,
+  "p": 1.0
+ },
+ "버그그대로_포함": {
+  "n": 8,
+  "off": 8,
+  "x0": 6,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 7,
+  "off": 7,
+  "x0": 5,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "문맥필요_FINAL": {
+  "n": 4,
+  "off": 4,
+  "x0": 3,
+  "d": -1,
+  "lost": 1,
+  "gain": 0,
+  "p": 1.0
+ },
+ "잘림": {
+  "off": 1,
+  "x0": 0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "model": "qwen_ys_django22_limsort_c4",
+ "model_path": "models/Qwen3-Coder-30B-A3B-FP8",
+ "workload": "rag_li_ys_django22_limsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 1735082,
+ "reps": [
+  {
+   "off": 4.612086082116152,
+   "x0": 3.551115170503274,
+   "inj_tok": 924960,
+   "reuse_pct": 53.30929604479788
+  },
+  {
+   "off": 4.617125969666701,
+   "x0": 3.5310679582449107,
+   "inj_tok": 915536,
+   "reuse_pct": 52.766151686202726
+  },
+  {
+   "off": 4.615850485288179,
+   "x0": 3.529253678444104,
+   "inj_tok": 918080,
+   "reuse_pct": 52.912772998624845
+  }
+ ],
+ "off": 4.615020845690344,
+ "x0": 3.5371456023974295,
+ "delta_pct": -23.355804433678113,
+ "reuse_pct": 52.99607357654182
+}

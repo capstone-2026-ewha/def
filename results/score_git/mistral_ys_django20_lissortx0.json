@@ -1,0 +1,64 @@
+{
+ "workload": "rag_li_ys_django20_lissortfin_open.jsonl",
+ "off": "mistral_ys_django20_lissortoff",
+ "x0": "mistral_ys_django20_lissortx0",
+ "n_기출": 88,
+ "주_FINAL": {
+  "n": 88,
+  "off": 62,
+  "x0": 61,
+  "d": -1,
+  "lost": 3,
+  "gain": 2,
+  "p": 1.0
+ },
+ "주_포함": {
+  "n": 88,
+  "off": 62,
+  "x0": 61,
+  "d": -1,
+  "lost": 3,
+  "gain": 2,
+  "p": 1.0
+ },
+ "버그그대로_FINAL": {
+  "n": 88,
+  "off": 62,
+  "x0": 61,
+  "d": -1,
+  "lost": 3,
+  "gain": 2,
+  "p": 1.0
+ },
+ "버그그대로_포함": {
+  "n": 88,
+  "off": 62,
+  "x0": 61,
+  "d": -1,
+  "lost": 3,
+  "gain": 2,
+  "p": 1.0
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 88,
+  "off": 62,
+  "x0": 61,
+  "d": -1,
+  "lost": 3,
+  "gain": 2,
+  "p": 1.0
+ },
+ "문맥필요_FINAL": {
+  "n": 67,
+  "off": 43,
+  "x0": 42,
+  "d": -1,
+  "lost": 3,
+  "gain": 2,
+  "p": 1.0
+ },
+ "잘림": {
+  "off": 0,
+  "x0": 0
+ }
+}

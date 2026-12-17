@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_xarray20_lissort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_li_ys_xarray20_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 255931,
+ "reps": [
+  {
+   "off": 3.8332989513874054,
+   "x0": 3.357020229101181,
+   "inj_tok": 83376,
+   "reuse_pct": 32.577530662561394
+  },
+  {
+   "off": 3.8363255858421326,
+   "x0": 3.233795076608658,
+   "inj_tok": 86048,
+   "reuse_pct": 33.62156206164943
+  },
+  {
+   "off": 3.8322341442108154,
+   "x0": 3.311862587928772,
+   "inj_tok": 81520,
+   "reuse_pct": 31.8523351997218
+  }
+ ],
+ "off": 3.8339528938134513,
+ "x0": 3.30089263121287,
+ "delta_pct": -13.903672720151011,
+ "reuse_pct": 32.68380930797754
+}

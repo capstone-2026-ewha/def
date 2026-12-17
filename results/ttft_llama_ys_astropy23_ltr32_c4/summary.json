@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_astropy23_ltr32_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_astropy23_lfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 828589,
+ "reps": [
+  {
+   "off": 19.848745584487915,
+   "x0": 13.88227292895317,
+   "inj_tok": 425184,
+   "reuse_pct": 51.31422212942726
+  },
+  {
+   "off": 19.85774251818657,
+   "x0": 13.734131336212158,
+   "inj_tok": 443328,
+   "reuse_pct": 53.503968795144516
+  },
+  {
+   "off": 19.859228760004044,
+   "x0": 13.933765232563019,
+   "inj_tok": 443408,
+   "reuse_pct": 53.513623762806404
+  }
+ ],
+ "off": 19.855238954226177,
+ "x0": 13.850056499242783,
+ "delta_pct": -30.24482590628905,
+ "reuse_pct": 52.77727156245939
+}

@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_sympy21_bmssort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_bugloc_ys_sympy21_bmssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 381418,
+ "reps": [
+  {
+   "off": 4.798497581481934,
+   "x0": 5.64587504863739,
+   "inj_tok": 1168,
+   "reuse_pct": 0.30622571561908457
+  },
+  {
+   "off": 4.796669149398804,
+   "x0": 5.630814814567566,
+   "inj_tok": 1168,
+   "reuse_pct": 0.30622571561908457
+  },
+  {
+   "off": 4.798909664154053,
+   "x0": 5.527291655540466,
+   "inj_tok": 544,
+   "reuse_pct": 0.1426256757677928
+  }
+ ],
+ "off": 4.798025465011597,
+ "x0": 5.601327172915141,
+ "delta_pct": 16.742339401102,
+ "reuse_pct": 0.2516923690019873
+}

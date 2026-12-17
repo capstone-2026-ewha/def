@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_scikitlearn18_lissort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_li_ys_scikitlearn18_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 547523,
+ "reps": [
+  {
+   "off": 3.761246747440762,
+   "x0": 3.7669315470589533,
+   "inj_tok": 172192,
+   "reuse_pct": 31.44927245065504
+  },
+  {
+   "off": 3.7293620506922402,
+   "x0": 3.761678377787272,
+   "inj_tok": 166416,
+   "reuse_pct": 30.39433959851915
+  },
+  {
+   "off": 3.7625983158747354,
+   "x0": 3.743540604909261,
+   "inj_tok": 172880,
+   "reuse_pct": 31.5749292723776
+  }
+ ],
+ "off": 3.751069038002579,
+ "x0": 3.7573835099184953,
+ "delta_pct": 0.16833792851967055,
+ "reuse_pct": 31.139513773850595
+}

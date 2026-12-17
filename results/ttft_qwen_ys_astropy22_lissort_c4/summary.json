@@ -1,0 +1,31 @@
+{
+ "model": "qwen_ys_astropy22_lissort_c4",
+ "model_path": "models/Qwen3-Coder-30B-A3B-FP8",
+ "workload": "rag_li_ys_astropy22_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 265128,
+ "reps": [
+  {
+   "off": 1.926621978933161,
+   "x0": 2.383255438371138,
+   "inj_tok": 38000,
+   "reuse_pct": 14.33269967713708
+  },
+  {
+   "off": 1.9254441478035667,
+   "x0": 2.393458214673129,
+   "inj_tok": 37296,
+   "reuse_pct": 14.067167556802751
+  },
+  {
+   "off": 1.9249978932467373,
+   "x0": 2.407984126697887,
+   "inj_tok": 35392,
+   "reuse_pct": 13.349023867716724
+  }
+ ],
+ "off": 1.925688006661155,
+ "x0": 2.3948992599140513,
+ "delta_pct": 24.365902037601405,
+ "reuse_pct": 13.916297033885519
+}

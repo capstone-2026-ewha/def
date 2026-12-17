@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_django20_lissort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_li_ys_django20_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 1866547,
+ "reps": [
+  {
+   "off": 3.772082463900248,
+   "x0": 3.465282758076986,
+   "inj_tok": 878672,
+   "reuse_pct": 47.07473211229077
+  },
+  {
+   "off": 3.7760734717051188,
+   "x0": 3.3837390104929606,
+   "inj_tok": 878768,
+   "reuse_pct": 47.07987529914865
+  },
+  {
+   "off": 3.7735833326975503,
+   "x0": 3.3560818314552305,
+   "inj_tok": 870544,
+   "reuse_pct": 46.63927562499096
+  }
+ ],
+ "off": 3.7739130894343056,
+ "x0": 3.401701200008392,
+ "delta_pct": -9.862757318603395,
+ "reuse_pct": 46.93129434547679
+}

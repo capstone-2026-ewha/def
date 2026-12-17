@@ -1,0 +1,385 @@
+key,model,method,condition,snapshot,k,fresh_ttft_change_pct_check,ttft_change_pct,prompt_tokens,injected_tokens,reused_pct,n,off_correct,arm_correct
+llama_x0_check_django19,Llama,ReCoSpan,first-snapshot check,django19,0,-34.307018014819484,-34.43016474257461,,,,,,
+llama_x0_check_sympy17,Llama,ReCoSpan,first-snapshot check,sympy17,0,-20.073461250283238,-20.562244953335714,,,,,,
+llama_x0_check_pytest19,Llama,ReCoSpan,first-snapshot check,pytest19,0,-36.37080565477244,-37.86686331728451,,,,,,
+llama_x0_check_sphinx20,Llama,ReCoSpan,first-snapshot check,sphinx20,0,-32.49039366560197,-34.81196143615122,,,,,,
+llama_lego0_check_django19,Llama,LegoLink-0,first-snapshot check,django19,0,-39.77439358675402,-39.860001296422794,,,,,,
+llama_lego0_check_sympy17,Llama,LegoLink-0,first-snapshot check,sympy17,0,-34.875955955384384,-34.72968767875423,,,,,,
+llama_lego0_check_pytest19,Llama,LegoLink-0,first-snapshot check,pytest19,0,-37.39693931013694,-40.302468325292146,,,,,,
+llama_lego0_check_sphinx20,Llama,LegoLink-0,first-snapshot check,sphinx20,0,-33.67561440641856,-33.259406228009354,,,,,,
+llama_lego16_check_django19,Llama,LegoLink-16,first-snapshot check,django19,0,-35.87073654468174,-35.6584377755817,,,,,,
+llama_lego16_check_sympy17,Llama,LegoLink-16,first-snapshot check,sympy17,0,-25.87612121635729,-25.427677010990365,,,,,,
+llama_lego16_check_pytest19,Llama,LegoLink-16,first-snapshot check,pytest19,0,-37.57970839193302,-37.90499255576355,,,,,,
+llama_lego16_check_sphinx20,Llama,LegoLink-16,first-snapshot check,sphinx20,0,-30.401748374035225,-30.054843422028437,,,,,,
+llama_lego32_check_django19,Llama,LegoLink-32,first-snapshot check,django19,0,-35.95638413023004,-35.78163545729837,,,,,,
+llama_lego32_check_sympy17,Llama,LegoLink-32,first-snapshot check,sympy17,0,-25.39544828551766,-25.28968798284718,,,,,,
+llama_lego32_check_pytest19,Llama,LegoLink-32,first-snapshot check,pytest19,0,-38.218031663481796,-37.73790253112691,,,,,,
+llama_lego32_check_sphinx20,Llama,LegoLink-32,first-snapshot check,sphinx20,0,-30.258636142498673,-30.285282249491054,,,,,,
+llama_cb1k_check_django19,Llama,CacheBlend (layer 1),first-snapshot check,django19,0,-26.96851022092454,-27.072351793126995,,,,,,
+llama_cb1k_check_sympy17,Llama,CacheBlend (layer 1),first-snapshot check,sympy17,0,-10.287436126271006,-10.798629810884947,,,,,,
+llama_cb1k_check_pytest19,Llama,CacheBlend (layer 1),first-snapshot check,pytest19,0,-29.29744789527274,-29.519761159044396,,,,,,
+llama_cb1k_check_sphinx20,Llama,CacheBlend (layer 1),first-snapshot check,sphinx20,0,-21.74639413280092,-20.83745980229781,,,,,,
+llama_cbdev_check_django19,Llama,CacheBlend (all layers),first-snapshot check,django19,0,-17.595686733481607,-17.49316032264604,,,,,,
+llama_cbdev_check_sympy17,Llama,CacheBlend (all layers),first-snapshot check,sympy17,0,-0.5640568721202799,-0.45332191031048213,,,,,,
+llama_cbdev_check_pytest19,Llama,CacheBlend (all layers),first-snapshot check,pytest19,0,-20.65059613457024,-20.531409589937933,,,,,,
+llama_cbdev_check_sphinx20,Llama,CacheBlend (all layers),first-snapshot check,sphinx20,0,-19.100877003658958,-18.58701229522196,,,,,,
+llama_x0_fresh_django20,Llama,ReCoSpan,fresh,django20,1,,-33.5374611773252,2993614,2195760,73.34813372732756,119,83,81
+llama_x0_fresh_django21,Llama,ReCoSpan,fresh,django21,2,,-33.20463726815837,2646498,1909093.3333333333,72.13658704194498,105,69,64
+llama_x0_fresh_django22,Llama,ReCoSpan,fresh,django22,3,,-29.46297728906842,1900372,1284570.6666666667,67.59574792023176,77,54,53
+llama_x0_fresh_django23,Llama,ReCoSpan,fresh,django23,4,,-23.81376919757658,1310130,767733.3333333334,58.59978271876329,53,40,36
+llama_x0_fresh_sympy18,Llama,ReCoSpan,fresh,sympy18,1,,-23.924525973309272,1216422,639616,52.58175205644094,40,28,26
+llama_x0_fresh_sympy19,Llama,ReCoSpan,fresh,sympy19,2,,-26.924647052761692,1114633,566448,50.81923826048574,37,26,26
+llama_x0_fresh_sympy20,Llama,ReCoSpan,fresh,sympy20,3,,-18.572547053524158,1085580,483813.3333333333,44.56726665315622,36,22,22
+llama_x0_fresh_sympy21,Llama,ReCoSpan,fresh,sympy21,4,,-2.6229631454177813,611115,111232,18.201484172373448,20,15,14
+llama_x0_fresh_sympy22,Llama,ReCoSpan,fresh,sympy22,5,,1.0662164369491782,626407,121696,19.427624531654338,21,18,18
+llama_x0_fresh_pytest20,Llama,ReCoSpan,fresh,pytest20,1,,-26.617417432601563,272015,118325.33333333333,43.4995619114142,10,6,8
+llama_x0_fresh_pytest21,Llama,ReCoSpan,fresh,pytest21,2,,-27.472339387476964,274358,159232,58.038037892097186,10,7,8
+llama_x0_fresh_pytest22,Llama,ReCoSpan,fresh,pytest22,3,,-38.88337955469981,385865,123520,32.01119562541303,14,7,7
+llama_x0_fresh_sphinx21,Llama,ReCoSpan,fresh,sphinx21,1,,-38.20859619570065,726965,426992,58.73625277695625,27,18,15
+llama_x0_fresh_sphinx22,Llama,ReCoSpan,fresh,sphinx22,2,,-30.055744515444953,429252,262490.6666666667,61.150714886981696,16,11,12
+llama_x0_retained_django20,Llama,ReCoSpan,retained,django20,1,,-33.53411436179704,2993614,2382970.6666666665,79.60180125649688,119,85,80
+llama_x0_retained_django21,Llama,ReCoSpan,retained,django21,2,,-33.66158536778659,2646498,1957797.3333333333,73.97690583304174,105,65,59
+llama_x0_retained_django22,Llama,ReCoSpan,retained,django22,3,,-33.88261323055467,1900372,1312581.3333333333,69.06970494899595,77,51,54
+llama_x0_retained_django23,Llama,ReCoSpan,retained,django23,4,,-39.91210058695634,1310130,1057349.3333333333,80.70568060675912,53,42,36
+llama_x0_retained_sympy18,Llama,ReCoSpan,retained,sympy18,1,,-30.69314974167534,1216422,866181.3333333334,71.20730579793307,40,28,23
+llama_x0_retained_sympy19,Llama,ReCoSpan,retained,sympy19,2,,-25.387703765712683,1114633,737626.6666666666,66.17663990449472,37,27,26
+llama_x0_retained_sympy20,Llama,ReCoSpan,retained,sympy20,3,,-24.811666280002886,1085580,645914.6666666666,59.4994994994995,36,24,17
+llama_x0_retained_sympy21,Llama,ReCoSpan,retained,sympy21,4,,-15.068758033582455,611115,314000,51.38149120869231,20,15,14
+llama_x0_retained_sympy22,Llama,ReCoSpan,retained,sympy22,5,,-17.810663765896916,626407,314880,50.267637494472446,21,17,19
+llama_x0_retained_pytest20,Llama,ReCoSpan,retained,pytest20,1,,-33.048041180624786,272015,180496,66.35516423726632,10,7,8
+llama_x0_retained_pytest21,Llama,ReCoSpan,retained,pytest21,2,,-38.01654919720038,274358,196736,71.70776868179532,10,7,8
+llama_x0_retained_pytest22,Llama,ReCoSpan,retained,pytest22,3,,-39.0152630720294,385865,239872,62.16474673784873,14,7,7
+llama_x0_retained_sphinx21,Llama,ReCoSpan,retained,sphinx21,1,,-39.428386112756854,726965,573013.3333333334,78.82268518200097,27,20,19
+llama_x0_retained_sphinx22,Llama,ReCoSpan,retained,sphinx22,2,,-35.77335112586057,429252,324864,75.68141790836152,16,10,11
+llama_lego0_fresh_django20,Llama,LegoLink-0,fresh,django20,1,,-36.98513989370002,2993614,2736465,91.41008159368576,119,85,48
+llama_lego0_fresh_django21,Llama,LegoLink-0,fresh,django21,2,,-38.44959052964265,2646498,2473688.3333333335,93.47025137874026,105,65,35
+llama_lego0_fresh_django22,Llama,LegoLink-0,fresh,django22,3,,-33.71858964619694,1900372,1786631,94.01480341743617,77,51,21
+llama_lego0_fresh_django23,Llama,LegoLink-0,fresh,django23,4,,-34.672018126669094,1310130,1229552,93.849617976842,53,42,24
+llama_lego0_fresh_sympy18,Llama,LegoLink-0,fresh,sympy18,1,,-28.040914763914465,1216422,1182745.3333333333,97.23149806015785,40,28,16
+llama_lego0_fresh_sympy19,Llama,LegoLink-0,fresh,sympy19,2,,-24.561600810041455,1114633,1080561.6666666667,96.94326892050269,37,27,13
+llama_lego0_fresh_sympy20,Llama,LegoLink-0,fresh,sympy20,3,,-18.726528862295076,1085580,1057841,97.44477606440796,36,24,15
+llama_lego0_fresh_sympy21,Llama,LegoLink-0,fresh,sympy21,4,,-2.9483967614419444,611115,574797,94.05709236395768,20,15,8
+llama_lego0_fresh_sympy22,Llama,LegoLink-0,fresh,sympy22,5,,-0.21720629268494182,626407,603338,96.31725060543704,21,17,8
+llama_lego0_fresh_pytest20,Llama,LegoLink-0,fresh,pytest20,1,,-31.981576443499055,272015,242213,89.04398654485966,10,7,3
+llama_lego0_fresh_pytest21,Llama,LegoLink-0,fresh,pytest21,2,,-32.47150837261024,274358,253331,92.33592605282149,10,7,2
+llama_lego0_fresh_pytest22,Llama,LegoLink-0,fresh,pytest22,3,,-48.49227318856453,385865,341499,88.50219636401332,14,7,3
+llama_lego0_fresh_sphinx21,Llama,LegoLink-0,fresh,sphinx21,1,,-37.57115386406912,726965,669078,92.03716822680597,27,20,9
+llama_lego0_fresh_sphinx22,Llama,LegoLink-0,fresh,sphinx22,2,,-36.919976864014814,429252,399413,93.04860548116258,16,10,5
+llama_lego0_retained_django20,Llama,LegoLink-0,retained,django20,1,,-37.51239242907749,2993614,2733681.6666666665,91.31710590165153,119,85,48
+llama_lego0_retained_django21,Llama,LegoLink-0,retained,django21,2,,-39.92717591058549,2646498,2445690.3333333335,92.41232501718623,105,65,36
+llama_lego0_retained_django22,Llama,LegoLink-0,retained,django22,3,,-32.88145442244367,1900372,1785034.3333333333,93.93078477968172,77,51,21
+llama_lego0_retained_django23,Llama,LegoLink-0,retained,django23,4,,-35.72290841383176,1310130,1228932.3333333333,93.8023198715649,53,42,24
+llama_lego0_retained_sympy18,Llama,LegoLink-0,retained,sympy18,1,,-23.898708878200843,1216422,1182023,97.17211625570731,40,28,16
+llama_lego0_retained_sympy19,Llama,LegoLink-0,retained,sympy19,2,,-25.68120891804489,1114633,1078353.3333333333,96.74514690784619,37,27,13
+llama_lego0_retained_sympy20,Llama,LegoLink-0,retained,sympy20,3,,-19.765835559758703,1085580,1044037,96.17319773761491,36,24,16
+llama_lego0_retained_sympy21,Llama,LegoLink-0,retained,sympy21,4,,-3.6875381388196304,611115,571565,93.52822300221726,20,15,8
+llama_lego0_retained_sympy22,Llama,LegoLink-0,retained,sympy22,5,,-0.9742667740711738,626407,602805,96.23216215655317,21,17,8
+llama_lego0_retained_pytest20,Llama,LegoLink-0,retained,pytest20,1,,-33.56735773049596,272015,242171,89.02854621987758,10,7,3
+llama_lego0_retained_pytest21,Llama,LegoLink-0,retained,pytest21,2,,-31.373443910768785,274358,253286,92.31952412541278,10,7,2
+llama_lego0_retained_pytest22,Llama,LegoLink-0,retained,pytest22,3,,-50.11294051995015,385865,338594,87.74934238658598,14,7,3
+llama_lego0_retained_sphinx21,Llama,LegoLink-0,retained,sphinx21,1,,-38.99949206885586,726965,668047.3333333334,91.89539157089177,27,20,9
+llama_lego0_retained_sphinx22,Llama,LegoLink-0,retained,sphinx22,2,,-35.872591162483445,429252,399387,93.04254843308826,16,10,5
+llama_lego16_fresh_django20,Llama,LegoLink-16,fresh,django20,1,,-33.536338069888586,2993614,2699007.3333333335,90.15882920554667,119,85,63
+llama_lego16_fresh_django21,Llama,LegoLink-16,fresh,django21,2,,-34.47950806117232,2646498,2395550.6666666665,90.51775843649482,105,65,47
+llama_lego16_fresh_django22,Llama,LegoLink-16,fresh,django22,3,,-30.121623582546555,1900372,1675938,88.18999648489874,77,51,36
+llama_lego16_fresh_django23,Llama,LegoLink-16,fresh,django23,4,,-26.12806606609375,1310130,1153540.6666666667,88.04780187207885,53,42,27
+llama_lego16_fresh_sympy18,Llama,LegoLink-16,fresh,sympy18,1,,-20.996390497134055,1216422,1059635.3333333333,87.11083269895919,40,28,18
+llama_lego16_fresh_sympy19,Llama,LegoLink-16,fresh,sympy19,2,,-19.606054972097642,1114633,983405,88.22679751990117,37,27,20
+llama_lego16_fresh_sympy20,Llama,LegoLink-16,fresh,sympy20,3,,-11.643740320129451,1085580,951951,87.69054330404023,36,24,13
+llama_lego16_fresh_sympy21,Llama,LegoLink-16,fresh,sympy21,4,,5.221820753141,611115,547303.3333333334,89.55815735718046,20,15,8
+llama_lego16_fresh_sympy22,Llama,LegoLink-16,fresh,sympy22,5,,11.825747033586623,626407,498958.3333333333,79.6540162120368,21,17,12
+llama_lego16_fresh_pytest20,Llama,LegoLink-16,fresh,pytest20,1,,-31.07069619555566,272015,127443,46.85146039740455,10,7,5
+llama_lego16_fresh_pytest21,Llama,LegoLink-16,fresh,pytest21,2,,-33.91651733563666,274358,126714,46.18564065928459,10,7,2
+llama_lego16_fresh_pytest22,Llama,LegoLink-16,fresh,pytest22,3,,-44.98734042868725,385865,263227,68.21738172676973,14,7,5
+llama_lego16_fresh_sphinx21,Llama,LegoLink-16,fresh,sphinx21,1,,-36.18656541697551,726965,613473.3333333334,84.388290128594,27,20,8
+llama_lego16_fresh_sphinx22,Llama,LegoLink-16,fresh,sphinx22,2,,-29.938057495479814,429252,365569.6666666667,85.16434790441669,16,10,11
+llama_lego16_retained_django20,Llama,LegoLink-16,retained,django20,1,,-33.82805353469089,2993614,2702397,90.27205912318689,119,85,63
+llama_lego16_retained_django21,Llama,LegoLink-16,retained,django21,2,,-35.17494439838411,2646498,2429608.6666666665,91.80466664500281,105,65,46
+llama_lego16_retained_django22,Llama,LegoLink-16,retained,django22,3,,-29.877285429031808,1900372,1769713,93.12455666574755,77,51,36
+llama_lego16_retained_django23,Llama,LegoLink-16,retained,django23,4,,-29.863753804504487,1310130,1219646,93.09350980437056,53,42,27
+llama_lego16_retained_sympy18,Llama,LegoLink-16,retained,sympy18,1,,-17.986308693193187,1216422,1174967,96.59205440217293,40,28,18
+llama_lego16_retained_sympy19,Llama,LegoLink-16,retained,sympy19,2,,-20.315531155458228,1114633,1076506,96.57941223703227,37,27,20
+llama_lego16_retained_sympy20,Llama,LegoLink-16,retained,sympy20,3,,-14.218490780228052,1085580,1038905,95.70045505628327,36,24,14
+llama_lego16_retained_sympy21,Llama,LegoLink-16,retained,sympy21,4,,4.43539696559282,611115,568276,92.99002642710455,20,15,8
+llama_lego16_retained_sympy22,Llama,LegoLink-16,retained,sympy22,5,,11.631205654279329,626407,599082,95.6378201393024,21,17,12
+llama_lego16_retained_pytest20,Llama,LegoLink-16,retained,pytest20,1,,-38.901680908770146,272015,240696,88.4862967115784,10,7,5
+llama_lego16_retained_pytest21,Llama,LegoLink-16,retained,pytest21,2,,-36.05172573352117,274358,251734,91.75383987345002,10,7,2
+llama_lego16_retained_pytest22,Llama,LegoLink-16,retained,pytest22,3,,-44.90559827413439,385865,339354,87.94630246329675,14,7,5
+llama_lego16_retained_sphinx21,Llama,LegoLink-16,retained,sphinx21,1,,-36.9083637608106,726965,665638.3333333334,91.56401385669645,27,20,8
+llama_lego16_retained_sphinx22,Llama,LegoLink-16,retained,sphinx22,2,,-30.374122908372613,429252,396827,92.44616216115476,16,10,11
+llama_lego32_fresh_django20,Llama,LegoLink-32,fresh,django20,1,,-33.66586993606639,2993614,2681591,89.5770463393076,119,85,63
+llama_lego32_fresh_django21,Llama,LegoLink-32,fresh,django21,2,,-34.42609020600789,2646498,2382079.6666666665,90.0087461493138,105,65,47
+llama_lego32_fresh_django22,Llama,LegoLink-32,fresh,django22,3,,-30.25281153727003,1900372,1663141,87.51660201265858,77,51,33
+llama_lego32_fresh_django23,Llama,LegoLink-32,fresh,django23,4,,-26.32639223444676,1310130,1148763,87.68313068168807,53,42,28
+llama_lego32_fresh_sympy18,Llama,LegoLink-32,fresh,sympy18,1,,-21.074595777682344,1216422,1053418,86.599716216905,40,28,18
+llama_lego32_fresh_sympy19,Llama,LegoLink-32,fresh,sympy19,2,,-20.183888380958397,1114633,978477,87.78467890328027,37,27,18
+llama_lego32_fresh_sympy20,Llama,LegoLink-32,fresh,sympy20,3,,-12.139667068179504,1085580,944455.6666666666,87.00009825776696,36,24,13
+llama_lego32_fresh_sympy21,Llama,LegoLink-32,fresh,sympy21,4,,3.887997349494706,611115,544247,89.05803326706103,20,15,7
+llama_lego32_fresh_sympy22,Llama,LegoLink-32,fresh,sympy22,5,,11.33714682324641,626407,496131.3333333333,79.20271218765647,21,17,11
+llama_lego32_fresh_pytest20,Llama,LegoLink-32,fresh,pytest20,1,,-31.140504541173907,272015,126643,46.557358969174494,10,7,5
+llama_lego32_fresh_pytest21,Llama,LegoLink-32,fresh,pytest21,2,,-33.60565516979116,274358,125914,45.894050838685224,10,7,2
+llama_lego32_fresh_pytest22,Llama,LegoLink-32,fresh,pytest22,3,,-44.580412388884625,385865,261619,67.80065566972905,14,7,5
+llama_lego32_fresh_sphinx21,Llama,LegoLink-32,fresh,sphinx21,1,,-36.425105960903714,726965,609458.6666666666,83.83603979100323,27,20,11
+llama_lego32_fresh_sphinx22,Llama,LegoLink-32,fresh,sphinx22,2,,-30.126487820025066,429252,363098,84.58854006504338,16,10,11
+llama_lego32_retained_django20,Llama,LegoLink-32,retained,django20,1,,-34.25730959609619,2993614,2682027.3333333335,89.59162181007082,119,85,63
+llama_lego32_retained_django21,Llama,LegoLink-32,retained,django21,2,,-36.167928555115445,2646498,2403616.6666666665,90.82253856480023,105,65,48
+llama_lego32_retained_django22,Llama,LegoLink-32,retained,django22,3,,-30.04984890353709,1900372,1754807.6666666667,92.34021900273561,77,51,33
+llama_lego32_retained_django23,Llama,LegoLink-32,retained,django23,4,,-29.785488118269317,1310130,1210340,92.38319861387801,53,42,28
+llama_lego32_retained_sympy18,Llama,LegoLink-32,retained,sympy18,1,,-19.780435608221133,1216422,1167911,96.01199254863855,40,28,18
+llama_lego32_retained_sympy19,Llama,LegoLink-32,retained,sympy19,2,,-21.43673007619164,1114633,1070394,96.03107031641805,37,27,18
+llama_lego32_retained_sympy20,Llama,LegoLink-32,retained,sympy20,3,,-15.390969664815149,1085580,1032838,95.14158330109251,36,24,14
+llama_lego32_retained_sympy21,Llama,LegoLink-32,retained,sympy21,4,,4.565638591973225,611115,564980,92.45068440473561,20,15,7
+llama_lego32_retained_sympy22,Llama,LegoLink-32,retained,sympy22,5,,11.311032935320616,626407,595354,95.04267991896643,21,17,11
+llama_lego32_retained_pytest20,Llama,LegoLink-32,retained,pytest20,1,,-31.080937728497165,272015,239205,87.93816517471463,10,7,5
+llama_lego32_retained_pytest21,Llama,LegoLink-32,retained,pytest21,2,,-36.42394818293876,274358,250182,91.18815562148725,10,7,2
+llama_lego32_retained_pytest22,Llama,LegoLink-32,retained,pytest22,3,,-45.683650163189746,385865,337335,87.42306247003485,14,7,5
+llama_lego32_retained_sphinx21,Llama,LegoLink-32,retained,sphinx21,1,,-36.357708982233234,726965,661323.6666666666,90.97049605781112,27,20,11
+llama_lego32_retained_sphinx22,Llama,LegoLink-32,retained,sphinx22,2,,-30.169306372135264,429252,394235,91.84232106082209,16,10,11
+llama_cb1k_fresh_django20,Llama,CacheBlend (layer 1),fresh,django20,1,,-24.916449589688177,2993614,2295301.6666666665,76.67326738406042,119,85,73
+llama_cb1k_fresh_django21,Llama,CacheBlend (layer 1),fresh,django21,2,,-25.93301851378217,2646498,2069617,78.20209952926471,105,65,55
+llama_cb1k_fresh_django22,Llama,CacheBlend (layer 1),fresh,django22,3,,-19.759006866857394,1900372,1506089.3333333333,79.25234287462314,77,51,37
+llama_cb1k_fresh_django23,Llama,CacheBlend (layer 1),fresh,django23,4,,-15.16209209689143,1310130,1038498.3333333334,79.26681576128578,53,42,32
+llama_cb1k_fresh_sympy18,Llama,CacheBlend (layer 1),fresh,sympy18,1,,-7.403328907549408,1216422,1001704,82.34839554036346,40,28,23
+llama_cb1k_fresh_sympy19,Llama,CacheBlend (layer 1),fresh,sympy19,2,,-10.827716406323061,1114633,918060,82.36432978388402,37,27,24
+llama_cb1k_fresh_sympy20,Llama,CacheBlend (layer 1),fresh,sympy20,3,,0.382291363964067,1085580,896298,82.56397501796275,36,24,18
+llama_cb1k_fresh_sympy21,Llama,CacheBlend (layer 1),fresh,sympy21,4,,16.997919533664433,611115,486354,79.58469355195012,20,15,10
+llama_cb1k_fresh_sympy22,Llama,CacheBlend (layer 1),fresh,sympy22,5,,26.654947080274155,626407,511252,81.61658474442335,21,17,17
+llama_cb1k_fresh_pytest20,Llama,CacheBlend (layer 1),fresh,pytest20,1,,-29.681398886712717,272015,203073,74.65507416870393,10,7,6
+llama_cb1k_fresh_pytest21,Llama,CacheBlend (layer 1),fresh,pytest21,2,,-24.514421825657404,274358,213448,77.799080034116,10,7,4
+llama_cb1k_fresh_pytest22,Llama,CacheBlend (layer 1),fresh,pytest22,3,,-31.190718877013897,385865,286285,74.19304679097611,14,7,5
+llama_cb1k_fresh_sphinx21,Llama,CacheBlend (layer 1),fresh,sphinx21,1,,-24.659649567283026,726965,564252.3333333334,77.61753775399549,27,20,12
+llama_cb1k_fresh_sphinx22,Llama,CacheBlend (layer 1),fresh,sphinx22,2,,-18.23635972969236,429252,336894,78.48396745967403,16,10,9
+llama_cb1k_retained_django20,Llama,CacheBlend (layer 1),retained,django20,1,,-25.723582417740825,2993614,2285659,76.35115950152559,119,85,73
+llama_cb1k_retained_django21,Llama,CacheBlend (layer 1),retained,django21,2,,-27.400492515403016,2646498,2060593,77.86112062053324,105,65,54
+llama_cb1k_retained_django22,Llama,CacheBlend (layer 1),retained,django22,3,,-19.336759874835128,1900372,1508718.6666666667,79.39070175032398,77,51,37
+llama_cb1k_retained_django23,Llama,CacheBlend (layer 1),retained,django23,4,,-19.277424754491992,1310130,1034493,78.96109546380893,53,42,32
+llama_cb1k_retained_sympy18,Llama,CacheBlend (layer 1),retained,sympy18,1,,-9.654089274267358,1216422,1001704,82.34839554036346,40,28,23
+llama_cb1k_retained_sympy19,Llama,CacheBlend (layer 1),retained,sympy19,2,,-12.013039375951378,1114633,917073.3333333334,82.27581036388959,37,27,24
+llama_cb1k_retained_sympy20,Llama,CacheBlend (layer 1),retained,sympy20,3,,-2.3161045191956084,1085580,886986,81.70618471231968,36,24,17
+llama_cb1k_retained_sympy21,Llama,CacheBlend (layer 1),retained,sympy21,4,,16.054324811102827,611115,483170,79.0636786856811,20,15,9
+llama_cb1k_retained_sympy22,Llama,CacheBlend (layer 1),retained,sympy22,5,,23.754631275491025,626407,510916,81.56294549709693,21,17,17
+llama_cb1k_retained_pytest20,Llama,CacheBlend (layer 1),retained,pytest20,1,,-30.277283346548874,272015,203057,74.64919214013933,10,7,6
+llama_cb1k_retained_pytest21,Llama,CacheBlend (layer 1),retained,pytest21,2,,-24.939533686194608,274358,213416,77.78741644129204,10,7,4
+llama_cb1k_retained_pytest22,Llama,CacheBlend (layer 1),retained,pytest22,3,,-31.128772552393674,385865,283533,73.4798439868866,14,7,5
+llama_cb1k_retained_sphinx21,Llama,CacheBlend (layer 1),retained,sphinx21,1,,-25.764440840942097,726965,563281.6666666666,77.4840145903402,27,20,13
+llama_cb1k_retained_sphinx22,Llama,CacheBlend (layer 1),retained,sphinx22,2,,-18.215682079454943,429252,336894,78.48396745967403,16,10,9
+llama_cbdev_fresh_django20,Llama,CacheBlend (all layers),fresh,django20,1,,-14.631380268363376,2993614,2296660,76.7186417487358,119,85,69
+llama_cbdev_fresh_django21,Llama,CacheBlend (all layers),fresh,django21,2,,-15.532304990770912,2646498,2073221.6666666667,78.3383046828929,105,65,50
+llama_cbdev_fresh_django22,Llama,CacheBlend (all layers),fresh,django22,3,,-12.032052296173362,1900372,1506295,79.26316531710634,77,51,36
+llama_cbdev_fresh_django23,Llama,CacheBlend (all layers),fresh,django23,4,,-6.4655789425524635,1310130,1038850,79.29365788127896,53,42,35
+llama_cbdev_fresh_sympy18,Llama,CacheBlend (all layers),fresh,sympy18,1,,2.793261891903821,1216422,1001909,82.36524824444149,40,28,24
+llama_cbdev_fresh_sympy19,Llama,CacheBlend (all layers),fresh,sympy19,2,,1.8335752041143978,1114633,915367.3333333334,82.12275550188568,37,27,25
+llama_cbdev_fresh_sympy20,Llama,CacheBlend (all layers),fresh,sympy20,3,,4.5334578865591935,1085580,894353,82.38480812100444,36,24,21
+llama_cbdev_fresh_sympy21,Llama,CacheBlend (all layers),fresh,sympy21,4,,25.444023975098634,611115,486686,79.63902047896059,20,15,11
+llama_cbdev_fresh_sympy22,Llama,CacheBlend (all layers),fresh,sympy22,5,,36.79291315194444,626407,508012,81.09934914520431,21,17,15
+llama_cbdev_fresh_pytest20,Llama,CacheBlend (all layers),fresh,pytest20,1,,-22.93858896286098,272015,205754.66666666666,75.64092666458343,10,7,5
+llama_cbdev_fresh_pytest21,Llama,CacheBlend (all layers),fresh,pytest21,2,,-21.2137530536013,274358,213630,77.86541671830237,10,7,4
+llama_cbdev_fresh_pytest22,Llama,CacheBlend (all layers),fresh,pytest22,3,,-29.130742095867657,385865,287263,74.4465033107434,14,7,5
+llama_cbdev_fresh_sphinx21,Llama,CacheBlend (all layers),fresh,sphinx21,1,,-20.811853158364872,726965,563862,77.5638442015778,27,20,13
+llama_cbdev_fresh_sphinx22,Llama,CacheBlend (all layers),fresh,sphinx22,2,,-13.25005346511627,429252,337191,78.55315758575382,16,10,10
+llama_cbdev_retained_django20,Llama,CacheBlend (all layers),retained,django20,1,,-17.096126960138445,2993614,2288933,76.46052563891003,119,85,70
+llama_cbdev_retained_django21,Llama,CacheBlend (all layers),retained,django21,2,,-18.65805474105784,2646498,2067840.3333333333,78.13496678755598,105,65,50
+llama_cbdev_retained_django22,Llama,CacheBlend (all layers),retained,django22,3,,-12.279922504912149,1900372,1505815,79.23790710450375,77,51,36
+llama_cbdev_retained_django23,Llama,CacheBlend (all layers),retained,django23,4,,-12.328950541522325,1310130,1038322,79.25335653713753,53,42,35
+llama_cbdev_retained_sympy18,Llama,CacheBlend (all layers),retained,sympy18,1,,1.2704941897368804,1216422,1001909,82.36524824444149,40,28,23
+llama_cbdev_retained_sympy19,Llama,CacheBlend (all layers),retained,sympy19,2,,1.29377877161006,1114633,912860.6666666666,81.89786832676465,37,27,25
+llama_cbdev_retained_sympy20,Llama,CacheBlend (all layers),retained,sympy20,3,,2.3878828605847753,1085580,884417,81.46953702168426,36,24,19
+llama_cbdev_retained_sympy21,Llama,CacheBlend (all layers),retained,sympy21,4,,24.16553901285213,611115,484590,79.29604084337645,20,15,11
+llama_cbdev_retained_sympy22,Llama,CacheBlend (all layers),retained,sympy22,5,,34.20870079809839,626407,507628,81.03804714825984,21,17,16
+llama_cbdev_retained_pytest20,Llama,CacheBlend (all layers),retained,pytest20,1,,-22.917393018486543,272015,205616,75.58994908369024,10,7,5
+llama_cbdev_retained_pytest21,Llama,CacheBlend (all layers),retained,pytest21,2,,-21.887579456142603,274358,213598,77.85375312547839,10,7,4
+llama_cbdev_retained_pytest22,Llama,CacheBlend (all layers),retained,pytest22,3,,-29.03720062732721,385865,285407,73.96550607077604,14,7,5
+llama_cbdev_retained_sphinx21,Llama,CacheBlend (all layers),retained,sphinx21,1,,-21.568922310464764,726965,563790.3333333334,77.55398586360187,27,20,12
+llama_cbdev_retained_sphinx22,Llama,CacheBlend (all layers),retained,sphinx22,2,,-13.772498732209629,429252,337191,78.55315758575382,16,10,10
+qwen_x0_check_django19,Qwen3,ReCoSpan,first-snapshot check,django19,0,-31.92784024349631,-32.42957490177117,,,,,,
+qwen_x0_check_sympy17,Qwen3,ReCoSpan,first-snapshot check,sympy17,0,-21.058336122291035,-21.707947700009594,,,,,,
+qwen_x0_check_pytest19,Qwen3,ReCoSpan,first-snapshot check,pytest19,0,-37.12277094728948,-37.709262097386826,,,,,,
+qwen_x0_check_sphinx20,Qwen3,ReCoSpan,first-snapshot check,sphinx20,0,-33.50446349970407,-34.45852187724736,,,,,,
+qwen_lego0_check_django19,Qwen3,LegoLink-0,first-snapshot check,django19,0,-42.6387181182118,-42.26501505827613,,,,,,
+qwen_lego0_check_sympy17,Qwen3,LegoLink-0,first-snapshot check,sympy17,0,-40.03903973285964,-40.44072860263053,,,,,,
+qwen_lego0_check_pytest19,Qwen3,LegoLink-0,first-snapshot check,pytest19,0,-39.701831762823815,-41.17958628940085,,,,,,
+qwen_lego0_check_sphinx20,Qwen3,LegoLink-0,first-snapshot check,sphinx20,0,-37.08567507647039,-37.24487267716218,,,,,,
+qwen_lego16_check_django19,Qwen3,LegoLink-16,first-snapshot check,django19,0,-33.71215014271738,-33.67290094901108,,,,,,
+qwen_lego16_check_sympy17,Qwen3,LegoLink-16,first-snapshot check,sympy17,0,-30.013809652099265,-29.763933766858486,,,,,,
+qwen_lego16_check_pytest19,Qwen3,LegoLink-16,first-snapshot check,pytest19,0,-38.127904550120626,-36.96609589379983,,,,,,
+qwen_lego16_check_sphinx20,Qwen3,LegoLink-16,first-snapshot check,sphinx20,0,-30.849962753690253,-30.768111239725883,,,,,,
+qwen_lego32_check_django19,Qwen3,LegoLink-32,first-snapshot check,django19,0,-33.37291801195532,-33.80894549856026,,,,,,
+qwen_lego32_check_sympy17,Qwen3,LegoLink-32,first-snapshot check,sympy17,0,-30.129138510634647,-30.01319789752932,,,,,,
+qwen_lego32_check_pytest19,Qwen3,LegoLink-32,first-snapshot check,pytest19,0,-37.7279867785354,-38.04331974148323,,,,,,
+qwen_lego32_check_sphinx20,Qwen3,LegoLink-32,first-snapshot check,sphinx20,0,-30.56863938295797,-30.57074457546046,,,,,,
+qwen_cb1k_check_django19,Qwen3,CacheBlend (layer 1),first-snapshot check,django19,0,-11.651333076886388,-11.799437883963867,,,,,,
+qwen_cb1k_check_sympy17,Qwen3,CacheBlend (layer 1),first-snapshot check,sympy17,0,0.12738481635063875,-0.037024542660585226,,,,,,
+qwen_cb1k_check_pytest19,Qwen3,CacheBlend (layer 1),first-snapshot check,pytest19,0,-18.443680487227436,-18.06242461969223,,,,,,
+qwen_cb1k_check_sphinx20,Qwen3,CacheBlend (layer 1),first-snapshot check,sphinx20,0,-8.75164694354473,-8.323686419543595,,,,,,
+qwen_cbdev_check_django19,Qwen3,CacheBlend (all layers),first-snapshot check,django19,0,26.18790024820674,26.1252211179872,,,,,,
+qwen_cbdev_check_sympy17,Qwen3,CacheBlend (all layers),first-snapshot check,sympy17,0,30.67217564551707,30.80613850573258,,,,,,
+qwen_cbdev_check_pytest19,Qwen3,CacheBlend (all layers),first-snapshot check,pytest19,0,12.882280744223747,13.621222271846177,,,,,,
+qwen_cbdev_check_sphinx20,Qwen3,CacheBlend (all layers),first-snapshot check,sphinx20,0,9.018816799842698,8.477353385092883,,,,,,
+qwen_x0_fresh_django20,Qwen3,ReCoSpan,fresh,django20,1,,-31.41364539957145,3007004,2202576,73.24818989266393,119,94,88
+qwen_x0_fresh_django21,Qwen3,ReCoSpan,fresh,django21,2,,-32.46318228013407,2658302,1963936,73.87934102295375,105,81,79
+qwen_x0_fresh_django22,Qwen3,ReCoSpan,fresh,django22,3,,-27.205014496339903,1908716,1304960,68.368473885062,77,59,63
+qwen_x0_fresh_django23,Qwen3,ReCoSpan,fresh,django23,4,,-22.224657564831666,1315583,781077.3333333334,59.37119386107402,53,46,44
+qwen_x0_fresh_sympy18,Qwen3,ReCoSpan,fresh,sympy18,1,,-25.20164475007319,1220961,638101.3333333334,52.262220769814384,40,27,30
+qwen_x0_fresh_sympy19,Qwen3,ReCoSpan,fresh,sympy19,2,,-29.35548671725953,1123277,604096,53.779788956775576,37,30,30
+qwen_x0_fresh_sympy20,Qwen3,ReCoSpan,fresh,sympy20,3,,-19.411482361056194,1091058,470709.3333333333,43.142466608863444,36,28,27
+qwen_x0_fresh_sympy21,Qwen3,ReCoSpan,fresh,sympy21,4,,-2.3837756923774034,616702,110122.66666666667,17.856706588703567,20,17,16
+qwen_x0_fresh_sympy22,Qwen3,ReCoSpan,fresh,sympy22,5,,-2.6058750518089013,629610,119258.66666666667,18.941672887448846,21,19,18
+qwen_x0_fresh_pytest20,Qwen3,ReCoSpan,fresh,pytest20,1,,-35.99114227763521,273168,115536,42.29485151994377,10,9,9
+qwen_x0_fresh_pytest21,Qwen3,ReCoSpan,fresh,pytest21,2,,-31.284432868912866,275510,159749.33333333334,57.98313430849455,10,8,8
+qwen_x0_fresh_pytest22,Qwen3,ReCoSpan,fresh,pytest22,3,,-38.10756379048344,387616,249968,64.48856600346735,14,10,7
+qwen_x0_fresh_sphinx21,Qwen3,ReCoSpan,fresh,sphinx21,1,,-37.17705777356208,730687,458160,62.70263464383518,27,21,19
+qwen_x0_fresh_sphinx22,Qwen3,ReCoSpan,fresh,sphinx22,2,,-30.24829055453419,430323,248053.33333333334,57.64352203654774,16,13,13
+qwen_x0_retained_django20,Qwen3,ReCoSpan,retained,django20,1,,-28.23099192255314,3007004,2414384,80.29201158362277,119,94,97
+qwen_x0_retained_django21,Qwen3,ReCoSpan,retained,django21,2,,-28.098239945129023,2658302,2015098.6666666667,75.80397812839425,105,81,74
+qwen_x0_retained_django22,Qwen3,ReCoSpan,retained,django22,3,,-28.942999619951138,1908716,1335568,69.97206499028667,77,59,62
+qwen_x0_retained_django23,Qwen3,ReCoSpan,retained,django23,4,,-30.720117082658803,1315583,1063664,80.85115116264045,53,46,45
+qwen_x0_retained_sympy18,Qwen3,ReCoSpan,retained,sympy18,1,,-28.182019607391243,1220961,899973.3333333334,73.71024408915055,40,27,28
+qwen_x0_retained_sympy19,Qwen3,ReCoSpan,retained,sympy19,2,,-22.749343026551973,1123277,760277.3333333334,67.6838690130158,37,30,31
+qwen_x0_retained_sympy20,Qwen3,ReCoSpan,retained,sympy20,3,,-20.94853057465874,1091058,628837.3333333334,57.63555496896896,36,28,27
+qwen_x0_retained_sympy21,Qwen3,ReCoSpan,retained,sympy21,4,,-10.82730507470548,616702,326634.6666666667,52.96474904681138,20,17,15
+qwen_x0_retained_sympy22,Qwen3,ReCoSpan,retained,sympy22,5,,-16.108850439186202,629610,318325.3333333333,50.55912919638082,21,19,18
+qwen_x0_retained_pytest20,Qwen3,ReCoSpan,retained,pytest20,1,,-36.35509767224598,273168,174853.33333333334,64.00944961830571,10,9,9
+qwen_x0_retained_pytest21,Qwen3,ReCoSpan,retained,pytest21,2,,-34.051050727077026,275510,194032,70.42648179739392,10,8,8
+qwen_x0_retained_pytest22,Qwen3,ReCoSpan,retained,pytest22,3,,-33.344925236201746,387616,260586.66666666666,67.22804700184375,14,10,8
+qwen_x0_retained_sphinx21,Qwen3,ReCoSpan,retained,sphinx21,1,,-28.887924351034243,730687,571568,78.22337060875587,27,21,23
+qwen_x0_retained_sphinx22,Qwen3,ReCoSpan,retained,sphinx22,2,,-23.650785263863312,430323,327189.3333333333,76.03342915283015,16,13,13
+qwen_lego0_fresh_django20,Qwen3,LegoLink-0,fresh,django20,1,,-40.53218187441428,3007004,2769873,92.11404441098183,119,94,66
+qwen_lego0_fresh_django21,Qwen3,LegoLink-0,fresh,django21,2,,-41.235462775107564,2658302,2519672.6666666665,94.78504198043211,105,81,45
+qwen_lego0_fresh_django22,Qwen3,LegoLink-0,fresh,django22,3,,-35.71184054748708,1908716,1809646.3333333333,94.80961721562208,77,59,32
+qwen_lego0_fresh_django23,Qwen3,LegoLink-0,fresh,django23,4,,-37.10214358389781,1315583,1242440.3333333333,94.44028490284029,53,46,23
+qwen_lego0_fresh_sympy18,Qwen3,LegoLink-0,fresh,sympy18,1,,-34.93792595187533,1220961,1188897,97.37387189271402,40,27,23
+qwen_lego0_fresh_sympy19,Qwen3,LegoLink-0,fresh,sympy19,2,,-31.610117532436295,1123277,1097368,97.69344516089976,37,30,22
+qwen_lego0_fresh_sympy20,Qwen3,LegoLink-0,fresh,sympy20,3,,-27.501604138572272,1091058,1063545,97.47831920942791,36,28,17
+qwen_lego0_fresh_sympy21,Qwen3,LegoLink-0,fresh,sympy21,4,,-15.795211976417603,616702,580148,94.07266394466046,20,17,9
+qwen_lego0_fresh_sympy22,Qwen3,LegoLink-0,fresh,sympy22,5,,-10.410280369126525,629610,605769,96.21337018154095,21,19,9
+qwen_lego0_fresh_pytest20,Qwen3,LegoLink-0,fresh,pytest20,1,,-35.902378200520374,273168,243071,88.98223803666608,10,9,6
+qwen_lego0_fresh_pytest21,Qwen3,LegoLink-0,fresh,pytest21,2,,-33.33933595860961,275510,254456,92.35817211716453,10,8,4
+qwen_lego0_fresh_pytest22,Qwen3,LegoLink-0,fresh,pytest22,3,,-53.45528114512214,387616,342572,88.37922067200529,14,10,2
+qwen_lego0_fresh_sphinx21,Qwen3,LegoLink-0,fresh,sphinx21,1,,-41.00024385253768,730687,672105.3333333334,91.98265924169083,27,21,8
+qwen_lego0_fresh_sphinx22,Qwen3,LegoLink-0,fresh,sphinx22,2,,-40.727741057042316,430323,400424,93.05196329268945,16,13,8
+qwen_lego0_retained_django20,Qwen3,LegoLink-0,retained,django20,1,,-40.31848703360318,3007004,2758969.6666666665,91.75144651176608,119,94,66
+qwen_lego0_retained_django21,Qwen3,LegoLink-0,retained,django21,2,,-41.329207141242144,2658302,2521423.3333333335,94.85089855604568,105,81,45
+qwen_lego0_retained_django22,Qwen3,LegoLink-0,retained,django22,3,,-34.89135302464119,1908716,1812950.6666666667,94.98273533970831,77,59,33
+qwen_lego0_retained_django23,Qwen3,LegoLink-0,retained,django23,4,,-37.91694161584163,1315583,1237852.6666666667,94.0915675154412,53,46,27
+qwen_lego0_retained_sympy18,Qwen3,LegoLink-0,retained,sympy18,1,,-34.894784183428314,1220961,1188894,97.37362618462015,40,27,21
+qwen_lego0_retained_sympy19,Qwen3,LegoLink-0,retained,sympy19,2,,-32.76049346962563,1123277,1091174,97.14202284921707,37,30,22
+qwen_lego0_retained_sympy20,Qwen3,LegoLink-0,retained,sympy20,3,,-27.471776150907747,1091058,1047851,96.03989888713524,36,28,17
+qwen_lego0_retained_sympy21,Qwen3,LegoLink-0,retained,sympy21,4,,-15.910704392212706,616702,576939,93.55231538084846,20,17,9
+qwen_lego0_retained_sympy22,Qwen3,LegoLink-0,retained,sympy22,5,,-10.954105784408387,629610,605579,96.18319277012753,21,19,9
+qwen_lego0_retained_pytest20,Qwen3,LegoLink-0,retained,pytest20,1,,-40.716867964229735,273168,243034,88.96869325836116,10,9,6
+qwen_lego0_retained_pytest21,Qwen3,LegoLink-0,retained,pytest21,2,,-33.62167879276118,275510,254418,92.3443795143552,10,8,4
+qwen_lego0_retained_pytest22,Qwen3,LegoLink-0,retained,pytest22,3,,-54.30691927557539,387616,342551,88.37380293899116,14,10,5
+qwen_lego0_retained_sphinx21,Qwen3,LegoLink-0,retained,sphinx21,1,,-41.89235710100188,730687,671181,91.85615728759373,27,21,8
+qwen_lego0_retained_sphinx22,Qwen3,LegoLink-0,retained,sphinx22,2,,-40.80481278874802,430323,400421,93.05126614194454,16,13,8
+qwen_lego16_fresh_django20,Qwen3,LegoLink-16,fresh,django20,1,,-32.358488276900246,3007004,2741397,91.16705531485825,119,94,58
+qwen_lego16_fresh_django21,Qwen3,LegoLink-16,fresh,django21,2,,-31.88300068866629,2658302,2507257,94.31798945341801,105,81,48
+qwen_lego16_fresh_django22,Qwen3,LegoLink-16,fresh,django22,3,,-28.37750899994891,1908716,1793347,93.9556749144451,77,59,35
+qwen_lego16_fresh_django23,Qwen3,LegoLink-16,fresh,django23,4,,-25.88587955690028,1315583,1233150,93.73410875634605,53,46,26
+qwen_lego16_fresh_sympy18,Qwen3,LegoLink-16,fresh,sympy18,1,,-25.350765318781587,1220961,1181924,96.80276437986144,40,27,25
+qwen_lego16_fresh_sympy19,Qwen3,LegoLink-16,fresh,sympy19,2,,-24.367920539147867,1123277,1085267,96.61615078026168,37,30,27
+qwen_lego16_fresh_sympy20,Qwen3,LegoLink-16,fresh,sympy20,3,,-18.37767343864926,1091058,1057437,96.91849562534713,36,28,17
+qwen_lego16_fresh_sympy21,Qwen3,LegoLink-16,fresh,sympy21,4,,-5.278413179589899,616702,576849,93.53772162243676,20,17,12
+qwen_lego16_fresh_sympy22,Qwen3,LegoLink-16,fresh,sympy22,5,,1.2869759522550108,629610,605648,96.19415193532504,21,19,14
+qwen_lego16_fresh_pytest20,Qwen3,LegoLink-16,fresh,pytest20,1,,-36.03918677084395,273168,241587,88.43898260411176,10,9,7
+qwen_lego16_fresh_pytest21,Qwen3,LegoLink-16,fresh,pytest21,2,,-34.861570606341544,275510,252897,91.79231243874996,10,8,4
+qwen_lego16_fresh_pytest22,Qwen3,LegoLink-16,fresh,pytest22,3,,-43.250239240485115,387616,341581.3333333333,88.12364126695834,14,10,5
+qwen_lego16_fresh_sphinx21,Qwen3,LegoLink-16,fresh,sphinx21,1,,-36.549981505822835,730687,667835,91.39823207474609,27,21,14
+qwen_lego16_fresh_sphinx22,Qwen3,LegoLink-16,fresh,sphinx22,2,,-30.398656299690423,430323,397865,92.45729370728499,16,13,6
+qwen_lego16_retained_django20,Qwen3,LegoLink-16,retained,django20,1,,-33.27738916826343,3007004,2739100.3333333335,91.0906780746994,119,94,59
+qwen_lego16_retained_django21,Qwen3,LegoLink-16,retained,django21,2,,-33.241185840416975,2658302,2492095.3333333335,93.74763790319284,105,81,48
+qwen_lego16_retained_django22,Qwen3,LegoLink-16,retained,django22,3,,-27.98067363482742,1908716,1790788.3333333333,93.82162319241486,77,59,35
+qwen_lego16_retained_django23,Qwen3,LegoLink-16,retained,django23,4,,-28.77052615793286,1315583,1228023,93.34439560255795,53,46,26
+qwen_lego16_retained_sympy18,Qwen3,LegoLink-16,retained,sympy18,1,,-24.935104307426645,1220961,1179773,96.62659167655642,40,27,25
+qwen_lego16_retained_sympy19,Qwen3,LegoLink-16,retained,sympy19,2,,-25.92150557388798,1123277,1085143,96.6051116509997,37,30,27
+qwen_lego16_retained_sympy20,Qwen3,LegoLink-16,retained,sympy20,3,,-20.3296946534789,1091058,1041903,95.49473996799436,36,28,17
+qwen_lego16_retained_sympy21,Qwen3,LegoLink-16,retained,sympy21,4,,-5.3192814007529705,616702,576731,93.51858758363035,20,17,12
+qwen_lego16_retained_sympy22,Qwen3,LegoLink-16,retained,sympy22,5,,1.4941212581255756,629610,605621.6666666666,96.18996945198879,21,19,14
+qwen_lego16_retained_pytest20,Qwen3,LegoLink-16,retained,pytest20,1,,-33.07866167215701,273168,241587,88.43898260411176,10,9,7
+qwen_lego16_retained_pytest21,Qwen3,LegoLink-16,retained,pytest21,2,,-36.1914820596118,275510,252878,91.7854161373453,10,8,4
+qwen_lego16_retained_pytest22,Qwen3,LegoLink-16,retained,pytest22,3,,-43.33650901903514,387616,343509,88.62095475934946,14,10,5
+qwen_lego16_retained_sphinx21,Qwen3,LegoLink-16,retained,sphinx21,1,,-37.024405334107925,730687,666890,91.26890173220545,27,21,14
+qwen_lego16_retained_sphinx22,Qwen3,LegoLink-16,retained,sphinx22,2,,-30.868378435067925,430323,397865,92.45729370728499,16,13,6
+qwen_lego32_fresh_django20,Qwen3,LegoLink-32,fresh,django20,1,,-32.62837299667562,3007004,2721171,90.49442568084379,119,94,61
+qwen_lego32_fresh_django21,Qwen3,LegoLink-32,fresh,django21,2,,-31.781556024926573,2658302,2488958,93.62961770333092,105,81,52
+qwen_lego32_fresh_django22,Qwen3,LegoLink-32,fresh,django22,3,,-28.26232610317026,1908716,1780508.6666666667,93.2830586984479,77,59,41
+qwen_lego32_fresh_django23,Qwen3,LegoLink-32,fresh,django23,4,,-25.556188614218765,1315583,1223755,93.01997669474294,53,46,31
+qwen_lego32_fresh_sympy18,Qwen3,LegoLink-32,fresh,sympy18,1,,-25.96254328551113,1220961,1174852,96.22354849991113,40,27,25
+qwen_lego32_fresh_sympy19,Qwen3,LegoLink-32,fresh,sympy19,2,,-24.70916503606607,1123277,1079139,96.07060413415391,37,30,24
+qwen_lego32_fresh_sympy20,Qwen3,LegoLink-32,fresh,sympy20,3,,-17.89219874131662,1091058,1051229,96.34950662567893,36,28,17
+qwen_lego32_fresh_sympy21,Qwen3,LegoLink-32,fresh,sympy21,4,,-5.787107461335635,616702,573505,92.99548242100722,20,17,15
+qwen_lego32_fresh_sympy22,Qwen3,LegoLink-32,fresh,sympy22,5,,1.4376750572968167,629610,601872,95.5944155906037,21,19,15
+qwen_lego32_fresh_pytest20,Qwen3,LegoLink-32,fresh,pytest20,1,,-33.633208385898435,273168,240083,87.88840566977099,10,9,7
+qwen_lego32_fresh_pytest21,Qwen3,LegoLink-32,fresh,pytest21,2,,-34.7493571051294,275510,251329,91.22318609124896,10,8,5
+qwen_lego32_fresh_pytest22,Qwen3,LegoLink-32,fresh,pytest22,3,,-42.618319045821146,387616,338568,87.34623957731363,14,10,6
+qwen_lego32_fresh_sphinx21,Qwen3,LegoLink-32,fresh,sphinx21,1,,-36.37568156728859,730687,662605,90.68246732184916,27,21,13
+qwen_lego32_fresh_sphinx22,Qwen3,LegoLink-32,fresh,sphinx22,2,,-29.931337916272998,430323,395273,91.85495546368658,16,13,8
+qwen_lego32_retained_django20,Qwen3,LegoLink-32,retained,django20,1,,-33.28191435423676,3007004,2719804.3333333335,90.44897623459542,119,94,62
+qwen_lego32_retained_django21,Qwen3,LegoLink-32,retained,django21,2,,-32.25390100896751,2658302,2473821.3333333335,93.06020660306216,105,81,51
+qwen_lego32_retained_django22,Qwen3,LegoLink-32,retained,django22,3,,-27.424167527841004,1908716,1778820,93.19458735610746,77,59,41
+qwen_lego32_retained_django23,Qwen3,LegoLink-32,retained,django23,4,,-28.656200078894486,1315583,1218532,92.62296639588685,53,46,32
+qwen_lego32_retained_sympy18,Qwen3,LegoLink-32,retained,sympy18,1,,-24.88547136279109,1220961,1172717,96.04868623977343,40,27,25
+qwen_lego32_retained_sympy19,Qwen3,LegoLink-32,retained,sympy19,2,,-26.270900017716215,1123277,1079031,96.06098940866768,37,30,24
+qwen_lego32_retained_sympy20,Qwen3,LegoLink-32,retained,sympy20,3,,-20.18299826479527,1091058,1035855,94.94041563326606,36,28,17
+qwen_lego32_retained_sympy21,Qwen3,LegoLink-32,retained,sympy21,4,,-5.780900719384085,616702,572387.6666666666,92.81430361287407,20,17,14
+qwen_lego32_retained_sympy22,Qwen3,LegoLink-32,retained,sympy22,5,,1.9552452221891914,629610,601867,95.59362144819809,21,19,15
+qwen_lego32_retained_pytest20,Qwen3,LegoLink-32,retained,pytest20,1,,-33.91629057960207,273168,240083,87.88840566977099,10,9,7
+qwen_lego32_retained_pytest21,Qwen3,LegoLink-32,retained,pytest21,2,,-37.539153889937594,275510,251326,91.22209720155348,10,8,5
+qwen_lego32_retained_pytest22,Qwen3,LegoLink-32,retained,pytest22,3,,-43.37748257587629,387616,339528,87.5939073722447,14,10,6
+qwen_lego32_retained_sphinx21,Qwen3,LegoLink-32,retained,sphinx21,1,,-37.424346068043604,730687,663490.6666666666,90.80367745240666,27,21,13
+qwen_lego32_retained_sphinx22,Qwen3,LegoLink-32,retained,sphinx22,2,,-30.544354080030864,430323,395273,91.85495546368658,16,13,8
+qwen_cb1k_fresh_django20,Qwen3,CacheBlend (layer 1),fresh,django20,1,,-11.151868934592782,3007004,2327073,77.38842382650638,119,94,83
+qwen_cb1k_fresh_django21,Qwen3,CacheBlend (layer 1),fresh,django21,2,,-10.628398998282847,2658302,2137591.6666666665,80.41191958877008,105,81,79
+qwen_cb1k_fresh_django22,Qwen3,CacheBlend (layer 1),fresh,django22,3,,-5.592954819426302,1908716,1521880.3333333333,79.73319935146628,77,59,52
+qwen_cb1k_fresh_django23,Qwen3,CacheBlend (layer 1),fresh,django23,4,,-1.1865430767192808,1315583,1046781.3333333334,79.56786712304229,53,46,43
+qwen_cb1k_fresh_sympy18,Qwen3,CacheBlend (layer 1),fresh,sympy18,1,,6.571322200083301,1220961,1007959,82.55456152981135,40,27,29
+qwen_cb1k_fresh_sympy19,Qwen3,CacheBlend (layer 1),fresh,sympy19,2,,-3.3716451867893653,1123277,925528,82.39534860947033,37,30,26
+qwen_cb1k_fresh_sympy20,Qwen3,CacheBlend (layer 1),fresh,sympy20,3,,14.201487533672893,1091058,902160,82.68671326363952,36,28,24
+qwen_cb1k_fresh_sympy21,Qwen3,CacheBlend (layer 1),fresh,sympy21,4,,22.551994146983137,616702,491092,79.63197784343167,20,17,15
+qwen_cb1k_fresh_sympy22,Qwen3,CacheBlend (layer 1),fresh,sympy22,5,,28.64185524629914,629610,513950,81.62989787328664,21,19,16
+qwen_cb1k_fresh_pytest20,Qwen3,CacheBlend (layer 1),fresh,pytest20,1,,-21.997272453994697,273168,203845,74.62257658290869,10,9,8
+qwen_cb1k_fresh_pytest21,Qwen3,CacheBlend (layer 1),fresh,pytest21,2,,-23.691395988609976,275510,214410,77.82294653551595,10,8,6
+qwen_cb1k_fresh_pytest22,Qwen3,CacheBlend (layer 1),fresh,pytest22,3,,-21.880065229505917,387616,292078.6666666667,75.35258262472826,14,10,5
+qwen_cb1k_fresh_sphinx21,Qwen3,CacheBlend (layer 1),fresh,sphinx21,1,,-15.466823020171622,730687,566138.6666666666,77.48032559312902,27,21,16
+qwen_cb1k_fresh_sphinx22,Qwen3,CacheBlend (layer 1),fresh,sphinx22,2,,-9.846694689020993,430323,337809,78.501265328602,16,13,11
+qwen_cb1k_retained_django20,Qwen3,CacheBlend (layer 1),retained,django20,1,,-13.296452888455413,3007004,2320283.6666666665,77.16263984572906,119,94,83
+qwen_cb1k_retained_django21,Qwen3,CacheBlend (layer 1),retained,django21,2,,-11.915875211831404,2658302,2123479.6666666665,79.88105439738098,105,81,79
+qwen_cb1k_retained_django22,Qwen3,CacheBlend (layer 1),retained,django22,3,,-5.281430687224413,1908716,1521667,79.72202255338144,77,59,51
+qwen_cb1k_retained_django23,Qwen3,CacheBlend (layer 1),retained,django23,4,,-6.478850786986457,1315583,1047080,79.59056935214274,53,46,43
+qwen_cb1k_retained_sympy18,Qwen3,CacheBlend (layer 1),retained,sympy18,1,,3.663620641504028,1220961,1005815,82.37896214539204,40,27,29
+qwen_cb1k_retained_sympy19,Qwen3,CacheBlend (layer 1),retained,sympy19,2,,-3.9386972865416063,1123277,925528,82.39534860947033,37,30,26
+qwen_cb1k_retained_sympy20,Qwen3,CacheBlend (layer 1),retained,sympy20,3,,11.440559413443175,1091058,889956,81.56816594534845,36,28,25
+qwen_cb1k_retained_sympy21,Qwen3,CacheBlend (layer 1),retained,sympy21,4,,22.220644284026037,616702,490980,79.6138167218527,20,17,15
+qwen_cb1k_retained_sympy22,Qwen3,CacheBlend (layer 1),retained,sympy22,5,,27.08839234427919,629610,513614,81.57653150362923,21,19,16
+qwen_cb1k_retained_pytest20,Qwen3,CacheBlend (layer 1),retained,pytest20,1,,-22.302656877639105,273168,203845,74.62257658290869,10,9,8
+qwen_cb1k_retained_pytest21,Qwen3,CacheBlend (layer 1),retained,pytest21,2,,-24.54167509519783,275510,214394,77.81713912380675,10,8,6
+qwen_cb1k_retained_pytest22,Qwen3,CacheBlend (layer 1),retained,pytest22,3,,-22.65541917966847,387616,290681.3333333333,74.99208838988415,14,10,5
+qwen_cb1k_retained_sphinx21,Qwen3,CacheBlend (layer 1),retained,sphinx21,1,,-16.116254194606064,730687,567024,77.60149010451808,27,21,16
+qwen_cb1k_retained_sphinx22,Qwen3,CacheBlend (layer 1),retained,sphinx22,2,,-10.104060390138939,430323,337809,78.501265328602,16,13,11
+qwen_cbdev_fresh_django20,Qwen3,CacheBlend (all layers),fresh,django20,1,,25.549491671815705,3007004,2326522.3333333335,77.37011102523752,119,94,88
+qwen_cbdev_fresh_django21,Qwen3,CacheBlend (all layers),fresh,django21,2,,26.72881014439344,2658302,2132176,80.20819304954817,105,81,81
+qwen_cbdev_fresh_django22,Qwen3,CacheBlend (all layers),fresh,django22,3,,31.822648749261305,1908716,1519609,79.61420137935659,77,59,53
+qwen_cbdev_fresh_django23,Qwen3,CacheBlend (all layers),fresh,django23,4,,37.666753578078136,1315583,1046917.3333333334,79.57820474522197,53,46,41
+qwen_cbdev_fresh_sympy18,Qwen3,CacheBlend (all layers),fresh,sympy18,1,,31.927872324498352,1220961,1007851,82.54571603843202,40,27,27
+qwen_cbdev_fresh_sympy19,Qwen3,CacheBlend (all layers),fresh,sympy19,2,,33.414692009097806,1123277,925840,82.42312448309723,37,30,27
+qwen_cbdev_fresh_sympy20,Qwen3,CacheBlend (all layers),fresh,sympy20,3,,35.33940971344926,1091058,902128,82.68378033065153,36,28,23
+qwen_cbdev_fresh_sympy21,Qwen3,CacheBlend (all layers),fresh,sympy21,4,,59.69895610567567,616702,490960,79.61057366442787,20,17,16
+qwen_cbdev_fresh_sympy22,Qwen3,CacheBlend (all layers),fresh,sympy22,5,,56.86574845915029,629610,510336,81.05589174250727,21,19,19
+qwen_cbdev_fresh_pytest20,Qwen3,CacheBlend (all layers),fresh,pytest20,1,,-6.840297405617692,273168,204016,74.6851754231828,10,9,8
+qwen_cbdev_fresh_pytest21,Qwen3,CacheBlend (all layers),fresh,pytest21,2,,-2.281513977215009,275510,214447,77.83637617509346,10,8,8
+qwen_cbdev_fresh_pytest22,Qwen3,CacheBlend (all layers),fresh,pytest22,3,,-9.768627598112346,387616,284736,73.45826797655411,14,10,8
+qwen_cbdev_fresh_sphinx21,Qwen3,CacheBlend (all layers),fresh,sphinx21,1,,7.671666669502129,730687,568736,77.83579015364992,27,21,18
+qwen_cbdev_fresh_sphinx22,Qwen3,CacheBlend (all layers),fresh,sphinx22,2,,11.799355087353549,430323,338032,78.55308686730665,16,13,13
+qwen_cbdev_retained_django20,Qwen3,CacheBlend (all layers),retained,django20,1,,24.552093155598495,3007004,2315871.6666666665,77.01591573096233,119,94,89
+qwen_cbdev_retained_django21,Qwen3,CacheBlend (all layers),retained,django21,2,,26.600016448586096,2658302,2121888,79.82117908349014,105,81,81
+qwen_cbdev_retained_django22,Qwen3,CacheBlend (all layers),retained,django22,3,,32.06793766958253,1908716,1519321,79.59911270194203,77,59,53
+qwen_cbdev_retained_django23,Qwen3,CacheBlend (all layers),retained,django23,4,,33.00516828046077,1315583,1046704,79.56198886729305,53,46,41
+qwen_cbdev_retained_sympy18,Qwen3,CacheBlend (all layers),retained,sympy18,1,,30.118352724084907,1220961,1007851,82.54571603843202,40,27,27
+qwen_cbdev_retained_sympy19,Qwen3,CacheBlend (all layers),retained,sympy19,2,,33.20116184241019,1123277,922880,82.15960978458564,37,30,27
+qwen_cbdev_retained_sympy20,Qwen3,CacheBlend (all layers),retained,sympy20,3,,26.56062701233332,1091058,890096,81.58099752717088,36,28,22
+qwen_cbdev_retained_sympy21,Qwen3,CacheBlend (all layers),retained,sympy21,4,,59.10400883673261,616702,487728,79.08649558457732,20,17,16
+qwen_cbdev_retained_sympy22,Qwen3,CacheBlend (all layers),retained,sympy22,5,,56.50598385777784,629610,509984,80.99998411715188,21,19,19
+qwen_cbdev_retained_pytest20,Qwen3,CacheBlend (all layers),retained,pytest20,1,,-7.278381948554192,273168,204010.66666666666,74.68322302270641,10,9,8
+qwen_cbdev_retained_pytest21,Qwen3,CacheBlend (all layers),retained,pytest21,2,,-2.3408458154064617,275510,214415,77.82476135167508,10,8,8
+qwen_cbdev_retained_pytest22,Qwen3,CacheBlend (all layers),retained,pytest22,3,,-10.554195188671201,387616,284720,73.45414017997193,14,10,8
+qwen_cbdev_retained_sphinx21,Qwen3,CacheBlend (all layers),retained,sphinx21,1,,7.337511145627024,730687,565120,77.3409134143621,27,21,18
+qwen_cbdev_retained_sphinx22,Qwen3,CacheBlend (all layers),retained,sphinx22,2,,11.438674708966618,430323,338032,78.55308686730665,16,13,13

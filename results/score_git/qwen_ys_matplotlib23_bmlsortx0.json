@@ -1,0 +1,64 @@
+{
+ "workload": "rag_bugloc_ys_matplotlib23_bmlsortfin_open.jsonl",
+ "off": "qwen_ys_matplotlib23_bmlsortoff",
+ "x0": "qwen_ys_matplotlib23_bmlsortx0",
+ "n_기출": 31,
+ "주_FINAL": {
+  "n": 31,
+  "off": 22,
+  "x0": 18,
+  "d": -4,
+  "lost": 4,
+  "gain": 0,
+  "p": 0.125
+ },
+ "주_포함": {
+  "n": 31,
+  "off": 22,
+  "x0": 19,
+  "d": -3,
+  "lost": 3,
+  "gain": 0,
+  "p": 0.25
+ },
+ "버그그대로_FINAL": {
+  "n": 31,
+  "off": 22,
+  "x0": 18,
+  "d": -4,
+  "lost": 4,
+  "gain": 0,
+  "p": 0.125
+ },
+ "버그그대로_포함": {
+  "n": 31,
+  "off": 22,
+  "x0": 19,
+  "d": -3,
+  "lost": 3,
+  "gain": 0,
+  "p": 0.25
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 31,
+  "off": 22,
+  "x0": 18,
+  "d": -4,
+  "lost": 4,
+  "gain": 0,
+  "p": 0.125
+ },
+ "문맥필요_FINAL": {
+  "n": 25,
+  "off": 16,
+  "x0": 12,
+  "d": -4,
+  "lost": 4,
+  "gain": 0,
+  "p": 0.125
+ },
+ "잘림": {
+  "off": 0,
+  "x0": 0
+ }
+}

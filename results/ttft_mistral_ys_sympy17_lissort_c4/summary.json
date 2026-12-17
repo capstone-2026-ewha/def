@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_sympy17_lissort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_li_ys_sympy17_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 491473,
+ "reps": [
+  {
+   "off": 3.4878851946662452,
+   "x0": 3.9086496829986572,
+   "inj_tok": 84736,
+   "reuse_pct": 17.241231970016667
+  },
+  {
+   "off": 3.487310732112211,
+   "x0": 3.986188902574427,
+   "inj_tok": 91968,
+   "reuse_pct": 18.712726843590595
+  },
+  {
+   "off": 3.490455655490651,
+   "x0": 3.911368398105397,
+   "inj_tok": 84992,
+   "reuse_pct": 17.29332028412548
+  }
+ ],
+ "off": 3.488550527423036,
+ "x0": 3.935402327892827,
+ "delta_pct": 12.80909641288403,
+ "reuse_pct": 17.74909303257758
+}

@@ -1,0 +1,1526 @@
+[
+ {
+  "name": "astropy22",
+  "repo": "astropy/astropy",
+  "year": 2022,
+  "date": "2022-02-01",
+  "snap": "ed8cab8ec1443838bf9dab406614b00be87a24a4",
+  "size": "s",
+  "n_cand": 21,
+  "n": 21,
+  "skipped": {},
+  "chars_med": 54661,
+  "nfiles_repo": 493,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "astropy22",
+  "repo": "astropy/astropy",
+  "year": 2022,
+  "date": "2022-02-01",
+  "snap": "ed8cab8ec1443838bf9dab406614b00be87a24a4",
+  "size": "m",
+  "n_cand": 21,
+  "n": 21,
+  "skipped": {},
+  "chars_med": 114701,
+  "nfiles_repo": 493,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "astropy22",
+  "repo": "astropy/astropy",
+  "year": 2022,
+  "date": "2022-02-01",
+  "snap": "ed8cab8ec1443838bf9dab406614b00be87a24a4",
+  "size": "l",
+  "n_cand": 21,
+  "n": 21,
+  "skipped": {},
+  "chars_med": 233236,
+  "nfiles_repo": 493,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "astropy23",
+  "repo": "astropy/astropy",
+  "year": 2023,
+  "date": "2023-03-01",
+  "snap": "09e54670e4a46ed510e32d8206e4853920684952",
+  "size": "s",
+  "n_cand": 15,
+  "n": 15,
+  "skipped": {},
+  "chars_med": 53846,
+  "nfiles_repo": 510,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "astropy23",
+  "repo": "astropy/astropy",
+  "year": 2023,
+  "date": "2023-03-01",
+  "snap": "09e54670e4a46ed510e32d8206e4853920684952",
+  "size": "m",
+  "n_cand": 15,
+  "n": 15,
+  "skipped": {},
+  "chars_med": 114203,
+  "nfiles_repo": 510,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "astropy23",
+  "repo": "astropy/astropy",
+  "year": 2023,
+  "date": "2023-03-01",
+  "snap": "09e54670e4a46ed510e32d8206e4853920684952",
+  "size": "l",
+  "n_cand": 15,
+  "n": 15,
+  "skipped": {},
+  "chars_med": 234062,
+  "nfiles_repo": 510,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django19",
+  "repo": "django/django",
+  "year": 2019,
+  "date": "2019-03-01",
+  "snap": "4dcbe6eb2de38a856dae39928692e46fbcf5c475",
+  "size": "s",
+  "n_cand": 115,
+  "n": 114,
+  "skipped": {
+   "정답 파일이 조립 대상 밖": 1
+  },
+  "chars_med": 58985,
+  "nfiles_repo": 666,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django19",
+  "repo": "django/django",
+  "year": 2019,
+  "date": "2019-03-01",
+  "snap": "4dcbe6eb2de38a856dae39928692e46fbcf5c475",
+  "size": "m",
+  "n_cand": 115,
+  "n": 114,
+  "skipped": {
+   "정답 파일이 조립 대상 밖": 1
+  },
+  "chars_med": 118617,
+  "nfiles_repo": 666,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django19",
+  "repo": "django/django",
+  "year": 2019,
+  "date": "2019-03-01",
+  "snap": "4dcbe6eb2de38a856dae39928692e46fbcf5c475",
+  "size": "l",
+  "n_cand": 115,
+  "n": 114,
+  "skipped": {
+   "정답 파일이 조립 대상 밖": 1
+  },
+  "chars_med": 233694,
+  "nfiles_repo": 666,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django20",
+  "repo": "django/django",
+  "year": 2020,
+  "date": "2020-01-01",
+  "snap": "9762617a03f2bff93384604799572e4fdf4b00b4",
+  "size": "s",
+  "n_cand": 119,
+  "n": 119,
+  "skipped": {},
+  "chars_med": 58665,
+  "nfiles_repo": 669,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django20",
+  "repo": "django/django",
+  "year": 2020,
+  "date": "2020-01-01",
+  "snap": "9762617a03f2bff93384604799572e4fdf4b00b4",
+  "size": "m",
+  "n_cand": 119,
+  "n": 119,
+  "skipped": {},
+  "chars_med": 118830,
+  "nfiles_repo": 669,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django20",
+  "repo": "django/django",
+  "year": 2020,
+  "date": "2020-01-01",
+  "snap": "9762617a03f2bff93384604799572e4fdf4b00b4",
+  "size": "l",
+  "n_cand": 119,
+  "n": 119,
+  "skipped": {},
+  "chars_med": 235006,
+  "nfiles_repo": 669,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django21",
+  "repo": "django/django",
+  "year": 2021,
+  "date": "2021-02-01",
+  "snap": "f9cfd346f0222d86bfbac26ef5455806965bae6b",
+  "size": "s",
+  "n_cand": 105,
+  "n": 105,
+  "skipped": {},
+  "chars_med": 59006,
+  "nfiles_repo": 685,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django21",
+  "repo": "django/django",
+  "year": 2021,
+  "date": "2021-02-01",
+  "snap": "f9cfd346f0222d86bfbac26ef5455806965bae6b",
+  "size": "m",
+  "n_cand": 105,
+  "n": 105,
+  "skipped": {},
+  "chars_med": 118582,
+  "nfiles_repo": 685,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django21",
+  "repo": "django/django",
+  "year": 2021,
+  "date": "2021-02-01",
+  "snap": "f9cfd346f0222d86bfbac26ef5455806965bae6b",
+  "size": "l",
+  "n_cand": 105,
+  "n": 105,
+  "skipped": {},
+  "chars_med": 234421,
+  "nfiles_repo": 685,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django22",
+  "repo": "django/django",
+  "year": 2022,
+  "date": "2022-03-01",
+  "snap": "9652a118ce8c1cbe1f7cf7a4423adb7c5c50757d",
+  "size": "s",
+  "n_cand": 78,
+  "n": 77,
+  "skipped": {
+   "정답 파일이 조립 대상 밖": 1
+  },
+  "chars_med": 57634,
+  "nfiles_repo": 689,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django22",
+  "repo": "django/django",
+  "year": 2022,
+  "date": "2022-03-01",
+  "snap": "9652a118ce8c1cbe1f7cf7a4423adb7c5c50757d",
+  "size": "m",
+  "n_cand": 78,
+  "n": 77,
+  "skipped": {
+   "정답 파일이 조립 대상 밖": 1
+  },
+  "chars_med": 117768,
+  "nfiles_repo": 689,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django22",
+  "repo": "django/django",
+  "year": 2022,
+  "date": "2022-03-01",
+  "snap": "9652a118ce8c1cbe1f7cf7a4423adb7c5c50757d",
+  "size": "l",
+  "n_cand": 78,
+  "n": 77,
+  "skipped": {
+   "정답 파일이 조립 대상 밖": 1
+  },
+  "chars_med": 234876,
+  "nfiles_repo": 689,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django23",
+  "repo": "django/django",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "c179ad9fe7e82dcb80261aa016f2fe18c8fcc181",
+  "size": "s",
+  "n_cand": 53,
+  "n": 53,
+  "skipped": {},
+  "chars_med": 58244,
+  "nfiles_repo": 693,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django23",
+  "repo": "django/django",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "c179ad9fe7e82dcb80261aa016f2fe18c8fcc181",
+  "size": "m",
+  "n_cand": 53,
+  "n": 53,
+  "skipped": {},
+  "chars_med": 117447,
+  "nfiles_repo": 693,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "django23",
+  "repo": "django/django",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "c179ad9fe7e82dcb80261aa016f2fe18c8fcc181",
+  "size": "l",
+  "n_cand": 53,
+  "n": 53,
+  "skipped": {},
+  "chars_med": 235330,
+  "nfiles_repo": 693,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib21",
+  "repo": "matplotlib/matplotlib",
+  "year": 2021,
+  "date": "2021-06-01",
+  "snap": "a26f9a322c1c2ed3c4b5bbe71d8bb32d054b5a62",
+  "size": "s",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 57375,
+  "nfiles_repo": 791,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib21",
+  "repo": "matplotlib/matplotlib",
+  "year": 2021,
+  "date": "2021-06-01",
+  "snap": "a26f9a322c1c2ed3c4b5bbe71d8bb32d054b5a62",
+  "size": "m",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 116747,
+  "nfiles_repo": 791,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib21",
+  "repo": "matplotlib/matplotlib",
+  "year": 2021,
+  "date": "2021-06-01",
+  "snap": "a26f9a322c1c2ed3c4b5bbe71d8bb32d054b5a62",
+  "size": "l",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 233722,
+  "nfiles_repo": 791,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib22",
+  "repo": "matplotlib/matplotlib",
+  "year": 2022,
+  "date": "2022-04-01",
+  "snap": "162e30645dd38cb265e315f3650a7d8dee8c4a5c",
+  "size": "s",
+  "n_cand": 35,
+  "n": 35,
+  "skipped": {},
+  "chars_med": 58021,
+  "nfiles_repo": 802,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib22",
+  "repo": "matplotlib/matplotlib",
+  "year": 2022,
+  "date": "2022-04-01",
+  "snap": "162e30645dd38cb265e315f3650a7d8dee8c4a5c",
+  "size": "m",
+  "n_cand": 35,
+  "n": 35,
+  "skipped": {},
+  "chars_med": 117633,
+  "nfiles_repo": 802,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib22",
+  "repo": "matplotlib/matplotlib",
+  "year": 2022,
+  "date": "2022-04-01",
+  "snap": "162e30645dd38cb265e315f3650a7d8dee8c4a5c",
+  "size": "l",
+  "n_cand": 35,
+  "n": 35,
+  "skipped": {},
+  "chars_med": 234479,
+  "nfiles_repo": 802,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib23",
+  "repo": "matplotlib/matplotlib",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "ba7f3f00a09ca7e1e169dece85606437f0666e15",
+  "size": "s",
+  "n_cand": 39,
+  "n": 39,
+  "skipped": {},
+  "chars_med": 58801,
+  "nfiles_repo": 798,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib23",
+  "repo": "matplotlib/matplotlib",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "ba7f3f00a09ca7e1e169dece85606437f0666e15",
+  "size": "m",
+  "n_cand": 39,
+  "n": 39,
+  "skipped": {},
+  "chars_med": 117555,
+  "nfiles_repo": 798,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "matplotlib23",
+  "repo": "matplotlib/matplotlib",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "ba7f3f00a09ca7e1e169dece85606437f0666e15",
+  "size": "l",
+  "n_cand": 39,
+  "n": 39,
+  "skipped": {},
+  "chars_med": 233208,
+  "nfiles_repo": 798,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "xarray20",
+  "repo": "pydata/xarray",
+  "year": 2020,
+  "date": "2020-04-01",
+  "snap": "b3bafeefbd6e6d70bce505ae1f0d9d5a2b015089",
+  "size": "s",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 53363,
+  "nfiles_repo": 94,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "xarray20",
+  "repo": "pydata/xarray",
+  "year": 2020,
+  "date": "2020-04-01",
+  "snap": "b3bafeefbd6e6d70bce505ae1f0d9d5a2b015089",
+  "size": "m",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 113708,
+  "nfiles_repo": 94,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "xarray20",
+  "repo": "pydata/xarray",
+  "year": 2020,
+  "date": "2020-04-01",
+  "snap": "b3bafeefbd6e6d70bce505ae1f0d9d5a2b015089",
+  "size": "l",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 232260,
+  "nfiles_repo": 94,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "xarray22",
+  "repo": "pydata/xarray",
+  "year": 2022,
+  "date": "2022-07-01",
+  "snap": "725258e27fff26a23bf978ca99da9c7a6e98cb4c",
+  "size": "s",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 56944,
+  "nfiles_repo": 111,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "xarray22",
+  "repo": "pydata/xarray",
+  "year": 2022,
+  "date": "2022-07-01",
+  "snap": "725258e27fff26a23bf978ca99da9c7a6e98cb4c",
+  "size": "m",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 116954,
+  "nfiles_repo": 111,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "xarray22",
+  "repo": "pydata/xarray",
+  "year": 2022,
+  "date": "2022-07-01",
+  "snap": "725258e27fff26a23bf978ca99da9c7a6e98cb4c",
+  "size": "l",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 233972,
+  "nfiles_repo": 111,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest19",
+  "repo": "pytest-dev/pytest",
+  "year": 2019,
+  "date": "2019-04-01",
+  "snap": "49d690d137be1edc79bfffce6720d1186c3eabf2",
+  "size": "s",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 58650,
+  "nfiles_repo": 74,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest19",
+  "repo": "pytest-dev/pytest",
+  "year": 2019,
+  "date": "2019-04-01",
+  "snap": "49d690d137be1edc79bfffce6720d1186c3eabf2",
+  "size": "m",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 118006,
+  "nfiles_repo": 74,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest19",
+  "repo": "pytest-dev/pytest",
+  "year": 2019,
+  "date": "2019-04-01",
+  "snap": "49d690d137be1edc79bfffce6720d1186c3eabf2",
+  "size": "l",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 238423,
+  "nfiles_repo": 74,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest20",
+  "repo": "pytest-dev/pytest",
+  "year": 2020,
+  "date": "2020-07-01",
+  "snap": "e6e300e729dd33956e5448d8be9a0b1540b4e53a",
+  "size": "s",
+  "n_cand": 10,
+  "n": 10,
+  "skipped": {},
+  "chars_med": 55463,
+  "nfiles_repo": 80,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest20",
+  "repo": "pytest-dev/pytest",
+  "year": 2020,
+  "date": "2020-07-01",
+  "snap": "e6e300e729dd33956e5448d8be9a0b1540b4e53a",
+  "size": "m",
+  "n_cand": 10,
+  "n": 10,
+  "skipped": {},
+  "chars_med": 115823,
+  "nfiles_repo": 80,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest20",
+  "repo": "pytest-dev/pytest",
+  "year": 2020,
+  "date": "2020-07-01",
+  "snap": "e6e300e729dd33956e5448d8be9a0b1540b4e53a",
+  "size": "l",
+  "n_cand": 10,
+  "n": 10,
+  "skipped": {},
+  "chars_med": 236388,
+  "nfiles_repo": 80,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest21",
+  "repo": "pytest-dev/pytest",
+  "year": 2021,
+  "date": "2021-01-01",
+  "snap": "5f11a35b99e3606b003f695b908496c363796074",
+  "size": "s",
+  "n_cand": 10,
+  "n": 10,
+  "skipped": {},
+  "chars_med": 56491,
+  "nfiles_repo": 83,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest21",
+  "repo": "pytest-dev/pytest",
+  "year": 2021,
+  "date": "2021-01-01",
+  "snap": "5f11a35b99e3606b003f695b908496c363796074",
+  "size": "m",
+  "n_cand": 10,
+  "n": 10,
+  "skipped": {},
+  "chars_med": 116835,
+  "nfiles_repo": 83,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest21",
+  "repo": "pytest-dev/pytest",
+  "year": 2021,
+  "date": "2021-01-01",
+  "snap": "5f11a35b99e3606b003f695b908496c363796074",
+  "size": "l",
+  "n_cand": 10,
+  "n": 10,
+  "skipped": {},
+  "chars_med": 233436,
+  "nfiles_repo": 83,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest22",
+  "repo": "pytest-dev/pytest",
+  "year": 2022,
+  "date": "2022-02-01",
+  "snap": "90b1c93f7ec2a03d706af093eef7705a9f59b24d",
+  "size": "s",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 58351,
+  "nfiles_repo": 86,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest22",
+  "repo": "pytest-dev/pytest",
+  "year": 2022,
+  "date": "2022-02-01",
+  "snap": "90b1c93f7ec2a03d706af093eef7705a9f59b24d",
+  "size": "m",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 118697,
+  "nfiles_repo": 86,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "pytest22",
+  "repo": "pytest-dev/pytest",
+  "year": 2022,
+  "date": "2022-02-01",
+  "snap": "90b1c93f7ec2a03d706af093eef7705a9f59b24d",
+  "size": "l",
+  "n_cand": 14,
+  "n": 14,
+  "skipped": {},
+  "chars_med": 237812,
+  "nfiles_repo": 86,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn18",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2018,
+  "date": "2018-01-01",
+  "snap": "5e26bf902621933bc8c7f3ce21c2085ee32651d3",
+  "size": "s",
+  "n_cand": 35,
+  "n": 35,
+  "skipped": {},
+  "chars_med": 57991,
+  "nfiles_repo": 494,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn18",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2018,
+  "date": "2018-01-01",
+  "snap": "5e26bf902621933bc8c7f3ce21c2085ee32651d3",
+  "size": "m",
+  "n_cand": 35,
+  "n": 35,
+  "skipped": {},
+  "chars_med": 117589,
+  "nfiles_repo": 494,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn18",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2018,
+  "date": "2018-01-01",
+  "snap": "5e26bf902621933bc8c7f3ce21c2085ee32651d3",
+  "size": "l",
+  "n_cand": 35,
+  "n": 35,
+  "skipped": {},
+  "chars_med": 234359,
+  "nfiles_repo": 494,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn19",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2019,
+  "date": "2019-02-01",
+  "snap": "3df0c1971ad7f27e3ccd75ef63d6b5543313bb52",
+  "size": "s",
+  "n_cand": 37,
+  "n": 37,
+  "skipped": {},
+  "chars_med": 57083,
+  "nfiles_repo": 544,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn19",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2019,
+  "date": "2019-02-01",
+  "snap": "3df0c1971ad7f27e3ccd75ef63d6b5543313bb52",
+  "size": "m",
+  "n_cand": 37,
+  "n": 37,
+  "skipped": {},
+  "chars_med": 116972,
+  "nfiles_repo": 544,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn19",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2019,
+  "date": "2019-02-01",
+  "snap": "3df0c1971ad7f27e3ccd75ef63d6b5543313bb52",
+  "size": "l",
+  "n_cand": 37,
+  "n": 37,
+  "skipped": {},
+  "chars_med": 234001,
+  "nfiles_repo": 544,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn23",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "96a0bc861ad2ba3c63db0326b42b41ddabeb2aff",
+  "size": "s",
+  "n_cand": 20,
+  "n": 20,
+  "skipped": {},
+  "chars_med": 56115,
+  "nfiles_repo": 617,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn23",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "96a0bc861ad2ba3c63db0326b42b41ddabeb2aff",
+  "size": "m",
+  "n_cand": 20,
+  "n": 20,
+  "skipped": {},
+  "chars_med": 115960,
+  "nfiles_repo": 617,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "scikitlearn23",
+  "repo": "scikit-learn/scikit-learn",
+  "year": 2023,
+  "date": "2023-01-01",
+  "snap": "96a0bc861ad2ba3c63db0326b42b41ddabeb2aff",
+  "size": "l",
+  "n_cand": 20,
+  "n": 20,
+  "skipped": {},
+  "chars_med": 234933,
+  "nfiles_repo": 617,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx20",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2020,
+  "date": "2020-06-01",
+  "snap": "88a3548a8268d3b99f2d79db08fe65da7d691592",
+  "size": "s",
+  "n_cand": 24,
+  "n": 24,
+  "skipped": {},
+  "chars_med": 58309,
+  "nfiles_repo": 186,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx20",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2020,
+  "date": "2020-06-01",
+  "snap": "88a3548a8268d3b99f2d79db08fe65da7d691592",
+  "size": "m",
+  "n_cand": 24,
+  "n": 24,
+  "skipped": {},
+  "chars_med": 118402,
+  "nfiles_repo": 186,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx20",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2020,
+  "date": "2020-06-01",
+  "snap": "88a3548a8268d3b99f2d79db08fe65da7d691592",
+  "size": "l",
+  "n_cand": 24,
+  "n": 24,
+  "skipped": {},
+  "chars_med": 235206,
+  "nfiles_repo": 186,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx21",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2021,
+  "date": "2021-04-01",
+  "snap": "e888a4424939fd34590e5443838709d00d8d8874",
+  "size": "s",
+  "n_cand": 27,
+  "n": 27,
+  "skipped": {},
+  "chars_med": 58463,
+  "nfiles_repo": 189,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx21",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2021,
+  "date": "2021-04-01",
+  "snap": "e888a4424939fd34590e5443838709d00d8d8874",
+  "size": "m",
+  "n_cand": 27,
+  "n": 27,
+  "skipped": {},
+  "chars_med": 117433,
+  "nfiles_repo": 189,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx21",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2021,
+  "date": "2021-04-01",
+  "snap": "e888a4424939fd34590e5443838709d00d8d8874",
+  "size": "l",
+  "n_cand": 27,
+  "n": 27,
+  "skipped": {},
+  "chars_med": 235144,
+  "nfiles_repo": 189,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx22",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2022,
+  "date": "2022-04-01",
+  "snap": "223b1a94f2cd1d2af6297fa419ab96758ddd31e2",
+  "size": "s",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 58514,
+  "nfiles_repo": 186,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx22",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2022,
+  "date": "2022-04-01",
+  "snap": "223b1a94f2cd1d2af6297fa419ab96758ddd31e2",
+  "size": "m",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 118423,
+  "nfiles_repo": 186,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sphinx22",
+  "repo": "sphinx-doc/sphinx",
+  "year": 2022,
+  "date": "2022-04-01",
+  "snap": "223b1a94f2cd1d2af6297fa419ab96758ddd31e2",
+  "size": "l",
+  "n_cand": 16,
+  "n": 16,
+  "skipped": {},
+  "chars_med": 236000,
+  "nfiles_repo": 186,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy17",
+  "repo": "sympy/sympy",
+  "year": 2017,
+  "date": "2017-01-01",
+  "snap": "25ea11a953ec1a83e73b58d43a1d5f4026e006bc",
+  "size": "s",
+  "n_cand": 34,
+  "n": 34,
+  "skipped": {},
+  "chars_med": 56871,
+  "nfiles_repo": 626,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy17",
+  "repo": "sympy/sympy",
+  "year": 2017,
+  "date": "2017-01-01",
+  "snap": "25ea11a953ec1a83e73b58d43a1d5f4026e006bc",
+  "size": "m",
+  "n_cand": 34,
+  "n": 34,
+  "skipped": {},
+  "chars_med": 116400,
+  "nfiles_repo": 626,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy17",
+  "repo": "sympy/sympy",
+  "year": 2017,
+  "date": "2017-01-01",
+  "snap": "25ea11a953ec1a83e73b58d43a1d5f4026e006bc",
+  "size": "l",
+  "n_cand": 34,
+  "n": 34,
+  "skipped": {},
+  "chars_med": 235028,
+  "nfiles_repo": 626,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy18",
+  "repo": "sympy/sympy",
+  "year": 2018,
+  "date": "2018-01-01",
+  "snap": "817eddecb960b5c62f3f884b486f1ff25556f9f0",
+  "size": "s",
+  "n_cand": 40,
+  "n": 40,
+  "skipped": {},
+  "chars_med": 58961,
+  "nfiles_repo": 677,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy18",
+  "repo": "sympy/sympy",
+  "year": 2018,
+  "date": "2018-01-01",
+  "snap": "817eddecb960b5c62f3f884b486f1ff25556f9f0",
+  "size": "m",
+  "n_cand": 40,
+  "n": 40,
+  "skipped": {},
+  "chars_med": 118150,
+  "nfiles_repo": 677,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy18",
+  "repo": "sympy/sympy",
+  "year": 2018,
+  "date": "2018-01-01",
+  "snap": "817eddecb960b5c62f3f884b486f1ff25556f9f0",
+  "size": "l",
+  "n_cand": 40,
+  "n": 40,
+  "skipped": {},
+  "chars_med": 236703,
+  "nfiles_repo": 677,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy19",
+  "repo": "sympy/sympy",
+  "year": 2019,
+  "date": "2019-02-01",
+  "snap": "084b39efe9fec1683c4958d37ff5b8ee16428b1d",
+  "size": "s",
+  "n_cand": 37,
+  "n": 37,
+  "skipped": {},
+  "chars_med": 57650,
+  "nfiles_repo": 751,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy19",
+  "repo": "sympy/sympy",
+  "year": 2019,
+  "date": "2019-02-01",
+  "snap": "084b39efe9fec1683c4958d37ff5b8ee16428b1d",
+  "size": "m",
+  "n_cand": 37,
+  "n": 37,
+  "skipped": {},
+  "chars_med": 116312,
+  "nfiles_repo": 751,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy19",
+  "repo": "sympy/sympy",
+  "year": 2019,
+  "date": "2019-02-01",
+  "snap": "084b39efe9fec1683c4958d37ff5b8ee16428b1d",
+  "size": "l",
+  "n_cand": 37,
+  "n": 37,
+  "skipped": {},
+  "chars_med": 233901,
+  "nfiles_repo": 751,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy20",
+  "repo": "sympy/sympy",
+  "year": 2020,
+  "date": "2020-01-01",
+  "snap": "c559a8421ac4865ebfe66024be6cd43a6103a62b",
+  "size": "s",
+  "n_cand": 36,
+  "n": 36,
+  "skipped": {},
+  "chars_med": 58327,
+  "nfiles_repo": 778,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy20",
+  "repo": "sympy/sympy",
+  "year": 2020,
+  "date": "2020-01-01",
+  "snap": "c559a8421ac4865ebfe66024be6cd43a6103a62b",
+  "size": "m",
+  "n_cand": 36,
+  "n": 36,
+  "skipped": {},
+  "chars_med": 118225,
+  "nfiles_repo": 778,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy20",
+  "repo": "sympy/sympy",
+  "year": 2020,
+  "date": "2020-01-01",
+  "snap": "c559a8421ac4865ebfe66024be6cd43a6103a62b",
+  "size": "l",
+  "n_cand": 36,
+  "n": 36,
+  "skipped": {},
+  "chars_med": 235720,
+  "nfiles_repo": 778,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy21",
+  "repo": "sympy/sympy",
+  "year": 2021,
+  "date": "2021-03-01",
+  "snap": "deafdbe14e3440737b1bcb2a960bca2c615ecb2b",
+  "size": "s",
+  "n_cand": 20,
+  "n": 20,
+  "skipped": {},
+  "chars_med": 57216,
+  "nfiles_repo": 861,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy21",
+  "repo": "sympy/sympy",
+  "year": 2021,
+  "date": "2021-03-01",
+  "snap": "deafdbe14e3440737b1bcb2a960bca2c615ecb2b",
+  "size": "m",
+  "n_cand": 20,
+  "n": 20,
+  "skipped": {},
+  "chars_med": 117235,
+  "nfiles_repo": 861,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy21",
+  "repo": "sympy/sympy",
+  "year": 2021,
+  "date": "2021-03-01",
+  "snap": "deafdbe14e3440737b1bcb2a960bca2c615ecb2b",
+  "size": "l",
+  "n_cand": 20,
+  "n": 20,
+  "skipped": {},
+  "chars_med": 235268,
+  "nfiles_repo": 861,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy22",
+  "repo": "sympy/sympy",
+  "year": 2022,
+  "date": "2022-01-01",
+  "snap": "b0b66d5511575eda9f0e3c7cc048b7bf63a85706",
+  "size": "s",
+  "n_cand": 21,
+  "n": 21,
+  "skipped": {},
+  "chars_med": 57723,
+  "nfiles_repo": 891,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy22",
+  "repo": "sympy/sympy",
+  "year": 2022,
+  "date": "2022-01-01",
+  "snap": "b0b66d5511575eda9f0e3c7cc048b7bf63a85706",
+  "size": "m",
+  "n_cand": 21,
+  "n": 21,
+  "skipped": {},
+  "chars_med": 115389,
+  "nfiles_repo": 891,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ },
+ {
+  "name": "sympy22",
+  "repo": "sympy/sympy",
+  "year": 2022,
+  "date": "2022-01-01",
+  "snap": "b0b66d5511575eda9f0e3c7cc048b7bf63a85706",
+  "size": "l",
+  "n_cand": 21,
+  "n": 21,
+  "skipped": {},
+  "chars_med": 231067,
+  "nfiles_repo": 891,
+  "audit": {
+   "tests": 0,
+   "untracked": 0,
+   "changed": 0
+  }
+ }
+]

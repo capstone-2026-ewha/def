@@ -1,0 +1,64 @@
+{
+ "workload": "rag_bugloc_ys_xarray22_ssortfin_open.jsonl",
+ "off": "llama_ys_xarray22_ssortoff",
+ "x0": "llama_ys_xarray22_ssortx0",
+ "n_기출": 5,
+ "주_FINAL": {
+  "n": 5,
+  "off": 4,
+  "x0": 2,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "주_포함": {
+  "n": 5,
+  "off": 4,
+  "x0": 2,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "버그그대로_FINAL": {
+  "n": 5,
+  "off": 4,
+  "x0": 2,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "버그그대로_포함": {
+  "n": 5,
+  "off": 4,
+  "x0": 2,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 5,
+  "off": 4,
+  "x0": 2,
+  "d": -2,
+  "lost": 2,
+  "gain": 0,
+  "p": 0.5
+ },
+ "문맥필요_FINAL": {
+  "n": 2,
+  "off": 1,
+  "x0": 1,
+  "d": 0,
+  "lost": 0,
+  "gain": 0,
+  "p": 1.0
+ },
+ "잘림": {
+  "off": 0,
+  "x0": 0
+ }
+}

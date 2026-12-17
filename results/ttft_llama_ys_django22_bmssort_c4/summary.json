@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_django22_bmssort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_django22_bmssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 942888,
+ "reps": [
+  {
+   "off": 2.7631178146753554,
+   "x0": 2.527554554817004,
+   "inj_tok": 445952,
+   "reuse_pct": 47.29639151203536
+  },
+  {
+   "off": 2.76490366153228,
+   "x0": 2.531175631743211,
+   "inj_tok": 446928,
+   "reuse_pct": 47.39990327589279
+  },
+  {
+   "off": 2.7647042457874003,
+   "x0": 2.477912652186858,
+   "inj_tok": 436288,
+   "reuse_pct": 46.2714553584307
+  }
+ ],
+ "off": 2.7642419073316784,
+ "x0": 2.512214279582358,
+ "delta_pct": -9.117423011381904,
+ "reuse_pct": 46.98925004878628
+}

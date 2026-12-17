@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_matplotlib22_lilsort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_li_ys_matplotlib22_lilsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 1509028,
+ "reps": [
+  {
+   "off": 14.106931527455648,
+   "x0": 9.830531160036722,
+   "inj_tok": 732144,
+   "reuse_pct": 48.51758880550924
+  },
+  {
+   "off": 14.121717148356968,
+   "x0": 9.786378807491726,
+   "inj_tok": 741664,
+   "reuse_pct": 49.14845847790763
+  },
+  {
+   "off": 14.120743208461338,
+   "x0": 9.809341510136923,
+   "inj_tok": 732144,
+   "reuse_pct": 48.51758880550924
+  }
+ ],
+ "off": 14.116463961424651,
+ "x0": 9.808750492555124,
+ "delta_pct": -30.515527689094093,
+ "reuse_pct": 48.72787869630871
+}

@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_pytest22_lsort_c1",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_pytest22_lsortfin_open.jsonl",
+ "conc": 1,
+ "total_prompt_tokens": 769738,
+ "reps": [
+  {
+   "off": 4.666917664664132,
+   "x0": 2.8123761926378523,
+   "inj_tok": 524288,
+   "reuse_pct": 68.11252659995999
+  },
+  {
+   "off": 4.666972432817731,
+   "x0": 2.8284189701080322,
+   "inj_tok": 524288,
+   "reuse_pct": 68.11252659995999
+  },
+  {
+   "off": 4.668310301644461,
+   "x0": 2.8142734595707486,
+   "inj_tok": 524288,
+   "reuse_pct": 68.11252659995999
+  }
+ ],
+ "off": 4.667400133042109,
+ "x0": 2.8183562074388777,
+ "delta_pct": -39.61614331098853,
+ "reuse_pct": 68.11252659995999
+}

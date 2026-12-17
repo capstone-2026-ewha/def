@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_astropy22_limsort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_li_ys_astropy22_limsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 488108,
+ "reps": [
+  {
+   "off": 6.1102143200961025,
+   "x0": 5.716125271537087,
+   "inj_tok": 106752,
+   "reuse_pct": 21.87056962803314
+  },
+  {
+   "off": 6.1035613796927715,
+   "x0": 5.760152188214389,
+   "inj_tok": 106832,
+   "reuse_pct": 21.88695944340187
+  },
+  {
+   "off": 6.09833194992759,
+   "x0": 5.791922374205156,
+   "inj_tok": 106576,
+   "reuse_pct": 21.834512034221934
+  }
+ ],
+ "off": 6.104035883238821,
+ "x0": 5.756066611318877,
+ "delta_pct": -5.70064263343273,
+ "reuse_pct": 21.86401370188565
+}

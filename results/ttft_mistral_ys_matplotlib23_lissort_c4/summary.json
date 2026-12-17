@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_matplotlib23_lissort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_li_ys_matplotlib23_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 604003,
+ "reps": [
+  {
+   "off": 3.80463764667511,
+   "x0": 4.136686086654663,
+   "inj_tok": 132016,
+   "reuse_pct": 21.856845081895287
+  },
+  {
+   "off": 3.805816423892975,
+   "x0": 4.1355022430419925,
+   "inj_tok": 134720,
+   "reuse_pct": 22.304524977524945
+  },
+  {
+   "off": 3.805774819850922,
+   "x0": 4.126978862285614,
+   "inj_tok": 137248,
+   "reuse_pct": 22.723065945036698
+  }
+ ],
+ "off": 3.805409630139669,
+ "x0": 4.1330557306607565,
+ "delta_pct": 8.610008707763269,
+ "reuse_pct": 22.294812001485642
+}

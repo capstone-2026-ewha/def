@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_astropy23_ssort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_bugloc_ys_astropy23_ssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 247384,
+ "reps": [
+  {
+   "off": 3.870760887861252,
+   "x0": 4.289534658193588,
+   "inj_tok": 3104,
+   "reuse_pct": 1.2547294893768393
+  },
+  {
+   "off": 3.8728391528129578,
+   "x0": 4.170963853597641,
+   "inj_tok": 3104,
+   "reuse_pct": 1.2547294893768393
+  },
+  {
+   "off": 3.874462842941284,
+   "x0": 4.1739523112773895,
+   "inj_tok": 3104,
+   "reuse_pct": 1.2547294893768393
+  }
+ ],
+ "off": 3.8726876278718314,
+ "x0": 4.21148360768954,
+ "delta_pct": 8.748342556197542,
+ "reuse_pct": 1.2547294893768393
+}

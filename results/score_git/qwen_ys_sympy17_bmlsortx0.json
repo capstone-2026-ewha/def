@@ -1,0 +1,64 @@
+{
+ "workload": "rag_bugloc_ys_sympy17_bmlsortfin_open.jsonl",
+ "off": "qwen_ys_sympy17_bmlsortoff",
+ "x0": "qwen_ys_sympy17_bmlsortx0",
+ "n_기출": 25,
+ "주_FINAL": {
+  "n": 25,
+  "off": 22,
+  "x0": 21,
+  "d": -1,
+  "lost": 1,
+  "gain": 0,
+  "p": 1.0
+ },
+ "주_포함": {
+  "n": 25,
+  "off": 22,
+  "x0": 22,
+  "d": 0,
+  "lost": 0,
+  "gain": 0,
+  "p": 1.0
+ },
+ "버그그대로_FINAL": {
+  "n": 25,
+  "off": 22,
+  "x0": 21,
+  "d": -1,
+  "lost": 1,
+  "gain": 0,
+  "p": 1.0
+ },
+ "버그그대로_포함": {
+  "n": 25,
+  "off": 22,
+  "x0": 22,
+  "d": 0,
+  "lost": 0,
+  "gain": 0,
+  "p": 1.0
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 25,
+  "off": 22,
+  "x0": 21,
+  "d": -1,
+  "lost": 1,
+  "gain": 0,
+  "p": 1.0
+ },
+ "문맥필요_FINAL": {
+  "n": 10,
+  "off": 7,
+  "x0": 6,
+  "d": -1,
+  "lost": 1,
+  "gain": 0,
+  "p": 1.0
+ },
+ "잘림": {
+  "off": 0,
+  "x0": 0
+ }
+}

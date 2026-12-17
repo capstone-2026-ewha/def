@@ -1,0 +1,6 @@
+# workload generation, scoring, figures (paper: Python 3.12)
+pandas==3.0.3
+pyarrow==24.0.0
+numpy==2.4.6
+matplotlib==3.10.9
+transformers==5.9.0

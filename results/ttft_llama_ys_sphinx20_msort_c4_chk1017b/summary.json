@@ -1,0 +1,19 @@
+{
+ "model": "llama_ys_sphinx20_msort_c4_chk1017b",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_sphinx20_msortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 648297,
+ "reps": [
+  {
+   "off": 7.19130273660024,
+   "x0": 4.760916888713837,
+   "inj_tok": 402560,
+   "reuse_pct": 62.094996583356085
+  }
+ ],
+ "off": 7.19130273660024,
+ "x0": 4.760916888713837,
+ "delta_pct": -33.79618320776455,
+ "reuse_pct": 62.094996583356085
+}

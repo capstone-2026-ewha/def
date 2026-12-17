@@ -1,0 +1,31 @@
+{
+ "model": "qwen_ys_sympy22_lissort_c4",
+ "model_path": "models/Qwen3-Coder-30B-A3B-FP8",
+ "workload": "rag_li_ys_sympy22_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 251852,
+ "reps": [
+  {
+   "off": 1.855524648319591,
+   "x0": 2.3446840156208384,
+   "inj_tok": 43248,
+   "reuse_pct": 17.17198989882947
+  },
+  {
+   "off": 1.8154798204248601,
+   "x0": 2.3983674266121606,
+   "inj_tok": 42928,
+   "reuse_pct": 17.044931150040497
+  },
+  {
+   "off": 1.8148359818892046,
+   "x0": 2.3895207968625156,
+   "inj_tok": 42928,
+   "reuse_pct": 17.044931150040497
+  }
+ ],
+ "off": 1.828613483544552,
+ "x0": 2.377524079698505,
+ "delta_pct": 30.017857852057084,
+ "reuse_pct": 17.08728406630349
+}

@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_sphinx21_ssort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_bugloc_ys_sphinx21_ssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 475984,
+ "reps": [
+  {
+   "off": 3.9551451546805247,
+   "x0": 3.249177200453622,
+   "inj_tok": 221424,
+   "reuse_pct": 46.51921072977243
+  },
+  {
+   "off": 3.9541299513408115,
+   "x0": 3.2518124410084317,
+   "inj_tok": 221424,
+   "reuse_pct": 46.51921072977243
+  },
+  {
+   "off": 3.954888548169817,
+   "x0": 3.248216611998422,
+   "inj_tok": 221424,
+   "reuse_pct": 46.51921072977243
+  }
+ ],
+ "off": 3.954721218063718,
+ "x0": 3.2497354178201587,
+ "delta_pct": -17.82643481981593,
+ "reuse_pct": 46.51921072977243
+}

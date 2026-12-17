@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_xarray20_lsort_c1",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_xarray20_lsortfin_open.jsonl",
+ "conc": 1,
+ "total_prompt_tokens": 867524,
+ "reps": [
+  {
+   "off": 4.7219430804252625,
+   "x0": 2.918541967868805,
+   "inj_tok": 608864,
+   "reuse_pct": 70.1841101802371
+  },
+  {
+   "off": 4.717555046081543,
+   "x0": 2.9006262123584747,
+   "inj_tok": 608864,
+   "reuse_pct": 70.1841101802371
+  },
+  {
+   "off": 4.720081627368927,
+   "x0": 2.9084420204162598,
+   "inj_tok": 608864,
+   "reuse_pct": 70.1841101802371
+  }
+ ],
+ "off": 4.719859917958577,
+ "x0": 2.9092034002145133,
+ "delta_pct": -38.362505439085254,
+ "reuse_pct": 70.1841101802371
+}

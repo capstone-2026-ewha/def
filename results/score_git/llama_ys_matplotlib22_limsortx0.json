@@ -1,0 +1,64 @@
+{
+ "workload": "rag_li_ys_matplotlib22_limsortfin_open.jsonl",
+ "off": "llama_ys_matplotlib22_limsortoff",
+ "x0": "llama_ys_matplotlib22_limsortx0",
+ "n_기출": 25,
+ "주_FINAL": {
+  "n": 25,
+  "off": 18,
+  "x0": 21,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "주_포함": {
+  "n": 25,
+  "off": 19,
+  "x0": 21,
+  "d": 2,
+  "lost": 0,
+  "gain": 2,
+  "p": 0.5
+ },
+ "버그그대로_FINAL": {
+  "n": 25,
+  "off": 18,
+  "x0": 21,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "버그그대로_포함": {
+  "n": 25,
+  "off": 19,
+  "x0": 21,
+  "d": 2,
+  "lost": 0,
+  "gain": 2,
+  "p": 0.5
+ },
+ "양쪽FINAL있음_FINAL": {
+  "n": 24,
+  "off": 18,
+  "x0": 20,
+  "d": 2,
+  "lost": 0,
+  "gain": 2,
+  "p": 0.5
+ },
+ "문맥필요_FINAL": {
+  "n": 22,
+  "off": 15,
+  "x0": 18,
+  "d": 3,
+  "lost": 0,
+  "gain": 3,
+  "p": 0.25
+ },
+ "잘림": {
+  "off": 1,
+  "x0": 0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_sphinx21_lissort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_li_ys_sphinx21_lissortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 325782,
+ "reps": [
+  {
+   "off": 2.7297927141189575,
+   "x0": 2.1124395302363803,
+   "inj_tok": 156736,
+   "reuse_pct": 48.110699793113184
+  },
+  {
+   "off": 2.742676087788173,
+   "x0": 2.0783681188310896,
+   "inj_tok": 159472,
+   "reuse_pct": 48.95052519783168
+  },
+  {
+   "off": 2.7434296097074236,
+   "x0": 2.075896212032863,
+   "inj_tok": 159472,
+   "reuse_pct": 48.95052519783168
+  }
+ ],
+ "off": 2.738632803871518,
+ "x0": 2.0889012870334445,
+ "delta_pct": -23.724667137542827,
+ "reuse_pct": 48.67058339625885
+}

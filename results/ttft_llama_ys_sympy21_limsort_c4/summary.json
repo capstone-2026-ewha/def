@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_sympy21_limsort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_li_ys_sympy21_limsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 443900,
+ "reps": [
+  {
+   "off": 5.8592315196990965,
+   "x0": 6.400540351867676,
+   "inj_tok": 86960,
+   "reuse_pct": 19.58999774724037
+  },
+  {
+   "off": 5.85584077835083,
+   "x0": 6.443642520904541,
+   "inj_tok": 86512,
+   "reuse_pct": 19.489074115791848
+  },
+  {
+   "off": 5.854646444320679,
+   "x0": 6.415232992172241,
+   "inj_tok": 86048,
+   "reuse_pct": 19.384546068934444
+  }
+ ],
+ "off": 5.856572914123535,
+ "x0": 6.419805288314819,
+ "delta_pct": 9.6170983004926,
+ "reuse_pct": 19.487872643988887
+}

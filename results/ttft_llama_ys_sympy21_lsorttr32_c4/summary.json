@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_sympy21_lsorttr32_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_sympy21_lsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 1201783,
+ "reps": [
+  {
+   "off": 22.89932076931,
+   "x0": 17.468549919128417,
+   "inj_tok": 488496,
+   "reuse_pct": 40.64760443441121
+  },
+  {
+   "off": 22.908024525642396,
+   "x0": 17.291582655906677,
+   "inj_tok": 499376,
+   "reuse_pct": 41.55292594420124
+  },
+  {
+   "off": 22.900425481796265,
+   "x0": 17.776271510124207,
+   "inj_tok": 505776,
+   "reuse_pct": 42.085468008783614
+  }
+ ],
+ "off": 22.90259025891622,
+ "x0": 17.5121346950531,
+ "delta_pct": -23.53644501745631,
+ "reuse_pct": 41.42866612913202
+}

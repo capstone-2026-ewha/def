@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_scikitlearn19_lsort_c4",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_scikitlearn19_lsortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 1970688,
+ "reps": [
+  {
+   "off": 18.640603128232453,
+   "x0": 10.994791319495754,
+   "inj_tok": 1338736,
+   "reuse_pct": 67.93241751104183
+  },
+  {
+   "off": 18.639271359694632,
+   "x0": 11.143903167624222,
+   "inj_tok": 1367312,
+   "reuse_pct": 69.38246947259029
+  },
+  {
+   "off": 18.644572797574494,
+   "x0": 10.985476305610256,
+   "inj_tok": 1358304,
+   "reuse_pct": 68.92537022603274
+  }
+ ],
+ "off": 18.641482428500527,
+ "x0": 11.041390264243411,
+ "delta_pct": -40.76978423474258,
+ "reuse_pct": 68.74675240322162
+}

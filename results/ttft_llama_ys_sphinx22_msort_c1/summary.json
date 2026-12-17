@@ -1,0 +1,31 @@
+{
+ "model": "llama_ys_sphinx22_msort_c1",
+ "model_path": "models/Llama-3.1-8B-Instruct",
+ "workload": "rag_bugloc_ys_sphinx22_msortfin_open.jsonl",
+ "conc": 1,
+ "total_prompt_tokens": 429252,
+ "reps": [
+  {
+   "off": 1.8211499452590942,
+   "x0": 1.4228754937648773,
+   "inj_tok": 194256,
+   "reuse_pct": 45.25453579715412
+  },
+  {
+   "off": 1.8151911795139313,
+   "x0": 1.422769695520401,
+   "inj_tok": 194256,
+   "reuse_pct": 45.25453579715412
+  },
+  {
+   "off": 1.8160385191440582,
+   "x0": 1.4240685403347015,
+   "inj_tok": 194256,
+   "reuse_pct": 45.25453579715412
+  }
+ ],
+ "off": 1.8174598813056946,
+ "x0": 1.4232379098733265,
+ "delta_pct": -21.690821100774567,
+ "reuse_pct": 45.25453579715412
+}

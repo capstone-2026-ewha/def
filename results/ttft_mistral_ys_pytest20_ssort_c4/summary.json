@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_pytest20_ssort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_bugloc_ys_pytest20_ssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 175174,
+ "reps": [
+  {
+   "off": 4.340382719039917,
+   "x0": 3.408505010604858,
+   "inj_tok": 368,
+   "reuse_pct": 0.210076837886901
+  },
+  {
+   "off": 4.347811317443847,
+   "x0": 3.397569274902344,
+   "inj_tok": 368,
+   "reuse_pct": 0.210076837886901
+  },
+  {
+   "off": 4.339926862716675,
+   "x0": 3.3925761699676515,
+   "inj_tok": 368,
+   "reuse_pct": 0.210076837886901
+  }
+ ],
+ "off": 4.342706966400146,
+ "x0": 3.3995501518249513,
+ "delta_pct": -21.718177668271675,
+ "reuse_pct": 0.210076837886901
+}

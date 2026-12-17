@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_matplotlib21_bmssort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_bugloc_ys_matplotlib21_bmssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 294657,
+ "reps": [
+  {
+   "off": 4.678033858537674,
+   "x0": 4.695866674184799,
+   "inj_tok": 80208,
+   "reuse_pct": 27.220802492389456
+  },
+  {
+   "off": 4.6722112596035,
+   "x0": 4.799944281578064,
+   "inj_tok": 82032,
+   "reuse_pct": 27.839827324652056
+  },
+  {
+   "off": 4.67511248588562,
+   "x0": 4.798079580068588,
+   "inj_tok": 82032,
+   "reuse_pct": 27.839827324652056
+  }
+ ],
+ "off": 4.675119201342265,
+ "x0": 4.764630178610484,
+ "delta_pct": 1.9146244921951863,
+ "reuse_pct": 27.633485713897855
+}

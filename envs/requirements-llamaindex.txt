@@ -1,0 +1,6 @@
+# LlamaIndex prompt assembly only: scripts/gen_yearsnap_li.py (paper: Python 3.13)
+llama-index-core==0.14.24
+llama-index-retrievers-bm25==0.8.0
+bm25s==0.3.11
+pandas==3.0.5
+pyarrow==25.0.1

@@ -1,0 +1,6 @@
+# Install vLLM first from the patched source: pip install -e deps/vllm
+# (paper: vllm 0.21.1rc1.dev171+g050611a3d, torch 2.11.0, flashinfer-python 0.6.11.post2)
+transformers==5.9.0
+openai==2.37.0
+numpy==2.3.5
+blake3==1.0.8

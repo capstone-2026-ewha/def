@@ -1,0 +1,31 @@
+{
+ "model": "mistral_ys_django20_bmssort_c4",
+ "model_path": "models/Mistral-7B-Instruct-v0.3",
+ "workload": "rag_bugloc_ys_django20_bmssortfin_open.jsonl",
+ "conc": 4,
+ "total_prompt_tokens": 1945041,
+ "reps": [
+  {
+   "off": 3.939793288707733,
+   "x0": 3.225442938009898,
+   "inj_tok": 1092160,
+   "reuse_pct": 56.151001444185496
+  },
+  {
+   "off": 3.943571988741557,
+   "x0": 3.172659730911255,
+   "inj_tok": 1103776,
+   "reuse_pct": 56.74821250554616
+  },
+  {
+   "off": 3.9450922926266987,
+   "x0": 3.2765520016352334,
+   "inj_tok": 1111456,
+   "reuse_pct": 57.14306279404907
+  }
+ ],
+ "off": 3.9428191900253298,
+ "x0": 3.224884890185462,
+ "delta_pct": -18.208653890498475,
+ "reuse_pct": 56.680758914593575
+}
